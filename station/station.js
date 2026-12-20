@@ -18,6 +18,8 @@
     taipei: ['#4fd8e6', '#ff8fb1', '#ffd97a', '#9be7c4', '#b6a5ff'],
     neworleans: ['#ffa36b', '#ffd23f', '#f0715a', '#5fc9b8', '#f3dcc0'],
     atlanta: ['#a98bff', '#ff6fd8', '#5fe3e8', '#ffd23f', '#7ef0b5'],
+    newyork: ['#ff5a5f', '#e9c46a', '#8ecae6', '#f4a261', '#c9b6ff'],
+    london: ['#7cf06a', '#ff4fd8', '#41e1ff', '#ffe14d', '#b18cff'],
   };
   const palette = PALETTES[lineId] || PALETTES.tokyo;
   const genres = [...new Set(tracks.map((t) => t.genre))];
@@ -177,6 +179,215 @@
       </svg>`;
   }
 
+  // 紐約：曼哈頓天際線，帝國大廈（階梯式退縮加天線）和克萊斯勒大廈（拱形皇冠）
+  function manhattanSkyline() {
+    const rand = G.seeded(52);
+    const W = 1600;
+    const H = 520;
+    let far = '';
+    let near = '';
+    let wins = '';
+    for (let x = 0; x < W;) {
+      const w = 50 + rand() * 80;
+      const hgt = 140 + rand() * 160;
+      far += `<rect x="${x.toFixed(0)}" y="${(H - hgt).toFixed(0)}" width="${w.toFixed(0)}" height="${hgt.toFixed(0)}"/>`;
+      x += w + 4 + rand() * 8;
+    }
+    for (let x = -10; x < W;) {
+      const w = 46 + rand() * 70;
+      const hgt = 80 + rand() * 130;
+      const y = H - hgt;
+      near += `<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="${w.toFixed(0)}" height="${hgt.toFixed(0)}"/>`;
+      for (let wy = y + 12; wy < H - 10; wy += 14) {
+        for (let wx = x + 7; wx < x + w - 9; wx += 10) {
+          if (rand() > 0.68) wins += `<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="4" height="6"/>`;
+        }
+      }
+      x += w + 3 + rand() * 6;
+    }
+    // 帝國大廈：三段退縮的塔身、頂上的觀景台和天線
+    const empire = `
+      <rect x="470" y="190" width="120" height="330"/>
+      <rect x="488" y="130" width="84" height="70"/>
+      <rect x="506" y="90" width="48" height="50"/>
+      <rect x="518" y="62" width="24" height="32"/>
+      <rect x="526" y="24" width="8" height="40"/>
+      <rect x="529" y="0" width="2.5" height="26"/>
+      <rect class="lit-top" x="506" y="90" width="48" height="6"/>`;
+    // 克萊斯勒大廈：層層的拱形皇冠和三角窗
+    let arcs = '';
+    for (let i = 0; i < 5; i++) {
+      const r = 34 - i * 6;
+      const cy = 150 - i * 20;
+      arcs += `<path class="deco" d="M${1080 - r} ${cy} A${r} ${r} 0 0 1 ${1080 + r} ${cy}" />`;
+    }
+    const chrysler = `
+      <rect x="1044" y="150" width="72" height="370"/>
+      <path d="M1046 150 Q1046 80 1080 40 Q1114 80 1114 150 Z"/>
+      <rect x="1078.5" y="0" width="3" height="44"/>
+      <g class="chrysler-crown">${arcs}</g>`;
+    return `
+      <svg class="ny-city" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs><filter id="ny-glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+        <g class="far">${far}</g>
+        <g class="towers">${empire}${chrysler}</g>
+        <g class="near">${near}</g>
+        <g class="wins">${wins}</g>
+      </svg>`;
+  }
+
+  // 紐約：可以彈的小鋼琴（兩個八度）。點琴鍵會亮起來並發出聲音，沒人彈時偶爾自己亮一下
+  function pianoKeyboard() {
+    const NAMES = ['Do', 'Do#', 'Re', 'Re#', 'Mi', 'Fa', 'Fa#', 'Sol', 'Sol#', 'La', 'La#', 'Si'];
+    const BLACK = [1, 3, 6, 8, 10];
+    const piano = h('div', { class: 'piano', role: 'group', 'aria-label': '小鋼琴：點琴鍵試彈' });
+    const whites = h('div', { class: 'piano-whites' });
+    const blacks = h('div', { class: 'piano-blacks', 'aria-hidden': 'true' });
+    let ctx = null;
+    const play = (midi) => {
+      try {
+        if (!ctx) {
+          if (navigator.audioSession) navigator.audioSession.type = 'playback';
+          ctx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        ctx.resume();
+        const t = ctx.currentTime;
+        const f = 440 * 2 ** ((midi - 69) / 12);
+        const out = ctx.createGain();
+        out.gain.setValueAtTime(0.0001, t);
+        out.gain.exponentialRampToValueAtTime(0.22, t + 0.01);
+        out.gain.exponentialRampToValueAtTime(0.0001, t + 1.6);
+        const lp = ctx.createBiquadFilter();
+        lp.type = 'lowpass';
+        lp.frequency.value = 2600;
+        out.connect(lp).connect(ctx.destination);
+        [[f, 'triangle', 1], [f * 2, 'sine', 0.35], [f * 3, 'sine', 0.12]].forEach(([freq, type, g]) => {
+          const o = ctx.createOscillator();
+          const og = ctx.createGain();
+          o.type = type;
+          o.frequency.value = freq;
+          og.gain.value = g;
+          o.connect(og).connect(out);
+          o.start(t);
+          o.stop(t + 1.7);
+        });
+      } catch {
+        // 不支援 Web Audio 的瀏覽器就只亮燈不出聲
+      }
+    };
+    const flash = (el) => {
+      el.classList.add('is-down');
+      setTimeout(() => el.classList.remove('is-down'), 260);
+    };
+    const keys = [];
+    let whiteIndex = 0;
+    for (let midi = 60; midi < 84; midi++) {
+      const n = midi % 12;
+      const octave = Math.floor(midi / 12) - 1;
+      const isBlack = BLACK.includes(n);
+      const key = h('button', {
+        type: 'button',
+        class: isBlack ? 'key black' : 'key white',
+        'aria-label': `${NAMES[n]}（第 ${octave} 個八度）`,
+        style: isBlack ? `--i:${whiteIndex}` : null,
+        tabindex: isBlack ? '-1' : null,
+      });
+      key.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        play(midi);
+        flash(key);
+      });
+      key.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          play(midi);
+          flash(key);
+        }
+      });
+      (isBlack ? blacks : whites).append(key);
+      keys.push(key);
+      if (!isBlack) whiteIndex++;
+    }
+    piano.style.setProperty('--whites', whiteIndex);
+    piano.append(whites, blacks, h('span', { class: 'piano-hint', 'aria-hidden': 'true' }, '點琴鍵試彈 ♪'));
+    // 沒人彈的時候，琴鍵偶爾自己亮一下，像自動演奏鋼琴
+    if (!G.reduceMotion) {
+      const SCALE = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21];
+      setInterval(() => {
+        if (document.hidden) return;
+        const k = keys[SCALE[Math.floor(Math.random() * SCALE.length)]];
+        if (k) k.classList.add('is-ghost'), setTimeout(() => k.classList.remove('is-ghost'), 420);
+      }, 1400);
+    }
+    return piano;
+  }
+
+  // 倫敦：泰晤士河畔的天際線，大笨鐘、倫敦眼（慢慢轉）、塔橋、碎片大廈
+  function londonSkyline() {
+    const rand = G.seeded(88);
+    const W = 1600;
+    const H = 440;
+    let far = '';
+    let wins = '';
+    for (let x = 0; x < W;) {
+      const w = 50 + rand() * 90;
+      const hgt = 60 + rand() * 110;
+      far += `<rect x="${x.toFixed(0)}" y="${(H - hgt).toFixed(0)}" width="${w.toFixed(0)}" height="${hgt.toFixed(0)}"/>`;
+      for (let wy = H - hgt + 12; wy < H - 10; wy += 15) {
+        for (let wx = x + 8; wx < x + w - 10; wx += 12) {
+          if (rand() > 0.74) wins += `<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="4" height="6"/>`;
+        }
+      }
+      x += w + 6 + rand() * 10;
+    }
+    // 倫敦眼：輪框、輻條和 32 個座艙，整個輪子慢慢轉
+    let spokes = '';
+    let pods = '';
+    for (let i = 0; i < 32; i++) {
+      const a = (i / 32) * Math.PI * 2;
+      const x = Math.cos(a) * 150;
+      const y = Math.sin(a) * 150;
+      if (i % 2 === 0) spokes += `<line x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
+      pods += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5"/>`;
+    }
+    const eye = `
+      <g transform="translate(560 250)">
+        <g class="eye-wheel">
+          <circle r="150" fill="none" stroke-width="4"/>
+          <circle r="140" fill="none" stroke-width="1.5"/>
+          <g class="eye-spokes">${spokes}</g>
+          <g class="eye-pods">${pods}</g>
+        </g>
+        <circle r="10" class="eye-hub"/>
+        <path d="M-60 190 L0 0 L60 190" fill="none" stroke-width="7" class="eye-legs"/>
+      </g>`;
+    // 大笨鐘（伊莉莎白塔）：塔身、亮著的鐘面、尖頂
+    const bigBen = `
+      <rect x="300" y="150" width="46" height="290"/>
+      <rect x="294" y="110" width="58" height="48"/>
+      <circle class="clock" cx="323" cy="134" r="17"/>
+      <path d="M294 110 L323 40 L352 110 Z"/>
+      <rect x="321.5" y="10" width="3" height="34"/>
+      <rect x="150" y="330" width="150" height="110"/><rect x="346" y="320" width="120" height="120"/>`;
+    // 塔橋：兩座哥德式塔樓和上方走道
+    const bridge = `
+      <rect x="860" y="250" width="38" height="190"/><rect x="1010" y="250" width="38" height="190"/>
+      <path d="M856 250 L879 205 L902 250 Z"/><path d="M1006 250 L1029 205 L1052 250 Z"/>
+      <rect x="898" y="268" width="112" height="9"/>
+      <path class="bridge-deck" d="M760 380 Q879 330 898 360 L1010 360 Q1029 330 1150 380" fill="none" stroke-width="5"/>`;
+    // 碎片大廈：細長的玻璃金字塔
+    const shard = `
+      <path d="M1240 440 L1300 30 L1312 60 L1360 440 Z"/>
+      <path class="shard-glass" d="M1300 30 L1312 60 L1330 440 L1300 440 Z"/>`;
+    return `
+      <svg class="ldn-city" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <g class="far">${far}</g>
+        <g class="wins">${wins}</g>
+        <g class="landmarks">${bigBen}${bridge}${shard}</g>
+        ${eye}
+      </svg>`;
+  }
+
   const ART = {
     // 東京：黃昏的海灣、條紋夕陽和天際線
     tokyo(art) {
@@ -233,6 +444,42 @@
       art.insertAdjacentHTML('beforeend', goldenHourScene());
       art.insertAdjacentHTML('beforeend', lowrider());
     },
+
+    // 紐約：裝飾藝術風的金色放射光、曼哈頓夜景、紅色霓虹招牌，底下是可以彈的鋼琴
+    newyork(art) {
+      art.append(h('div', { class: 'stars' }), h('div', { class: 'deco-rays' }));
+      art.insertAdjacentHTML('beforeend', manhattanSkyline());
+      art.insertAdjacentHTML('beforeend', `
+        <svg class="neon-sign" viewBox="0 0 70 260" aria-hidden="true">
+          <rect x="4" y="4" width="62" height="252" rx="10" fill="#120a10" stroke="#3a1a22" stroke-width="3"/>
+          <g class="neon-letters">
+            <text x="35" y="62">J</text><text x="35" y="122">A</text><text x="35" y="182">Z</text><text x="35" y="242">Z</text>
+          </g>
+        </svg>`);
+      art.parentElement.append(pianoKeyboard());
+    },
+
+    // 倫敦：泰晤士河夜景、會轉的倫敦眼，雷射光跟著 124 BPM 掃過天空（滑鼠移動時會跟著轉向）
+    london(art) {
+      const hero = art.parentElement;
+      const lasers = h('div', { class: 'lasers' });
+      const COLORS = ['#7cf06a', '#ff4fd8', '#41e1ff', '#7cf06a', '#ff4fd8', '#41e1ff'];
+      COLORS.forEach((c, i) => {
+        lasers.append(h('div', { class: 'laser', style: `--c:${c};--x:${8 + i * 17}%;--base:${-34 + i * 13}deg;--d:${(3.2 + (i % 3) * 0.9).toFixed(1)}s` },
+          h('i')));
+      });
+      art.append(h('div', { class: 'stars' }), lasers, h('div', { class: 'beat-glow' }));
+      art.insertAdjacentHTML('beforeend', londonSkyline());
+      art.append(h('div', { class: 'thames' }));
+      // 滑鼠在主視覺上移動時，雷射往滑鼠的方向偏
+      hero.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const r = hero.getBoundingClientRect();
+        const aim = ((e.clientX - r.left) / r.width - 0.5) * 50;
+        hero.style.setProperty('--aim', `${aim.toFixed(1)}deg`);
+      });
+      hero.addEventListener('pointerleave', () => hero.style.setProperty('--aim', '0deg'));
+    },
   };
 
   // ================================================================
@@ -278,6 +525,6 @@
 
   document.getElementById('footer').append(
     G.footerStations(lineId, '../'),
-    h('p', {}, '回到 ', h('a', { href: '../' }, 'GROOVE STATION 首頁'), '，看四條路線的介紹。'),
+    h('p', {}, '回到 ', h('a', { href: '../' }, 'GROOVE STATION 首頁'), '，看所有路線的介紹。'),
   );
 })();

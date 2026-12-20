@@ -1,4 +1,4 @@
-// GROOVE STATION 首頁：四條路線的總站。
+// GROOVE STATION 首頁：所有路線的總站。
 // 主視覺（車站分頁、翻牌看板、年代路線圖、黑膠唱片和城市夜景）、路線導覽車票、全部曲目清單。
 (() => {
   'use strict';
@@ -42,6 +42,9 @@
     document.body.classList.remove('theme-disco', 'theme-station');
     document.body.classList.add(`theme-${HERO_THEME}`);
     els.hero.prepend(G.stationTabs('home', ''));
+    // 站名牌底下的色帶：每條路線一段顏色
+    const step = 100 / G.LINES.length;
+    els.hero.style.setProperty('--line-stripe', `linear-gradient(90deg, ${G.LINES.map((l, i) => `${l.color} ${(i * step).toFixed(2)}% ${((i + 1) * step).toFixed(2)}%`).join(', ')})`);
     heroHooks = HERO_THEME === 'station' ? buildStation() : buildDisco();
   }
 
@@ -71,7 +74,7 @@
     return {};
   }
 
-  // ---------- 車站版：四個月台的翻牌看板 + 年代路線圖 ----------
+  // ---------- 車站版：每條路線一個月台的翻牌看板 + 年代路線圖 ----------
   function buildStation() {
     // 一條路線一個月台，每排輪流翻出那條路線的歌
     const board = G.createBoard({
@@ -85,13 +88,13 @@
       riders: SHOW_RIDERS ? goatCounterTotal : null,
     });
 
-    // 路線圖：四條路線並行，每一站是一個年代，點了就篩選那個年代的歌
+    // 路線圖：所有路線並行，每一站是一個年代，點了就篩選那個年代的歌
     const route = h('div', { class: 'route-wrap' },
       h('div', { class: 'route-lines', 'aria-hidden': 'true' }, G.LINES.map((l) => h('i', { style: `background:${l.color}` }))),
       h('ol', { class: 'route', 'aria-label': '年代路線圖：點一站篩選那個年代' },
         G.DECADES.map((d) => {
           const stop = h('button', { type: 'button', 'data-value': String(d), 'aria-pressed': 'false', 'aria-label': `${G.decadeLabel(d)}站` },
-            `${String(d).slice(2)}s`);
+            G.decadeShort(d));
           stop.addEventListener('click', () => {
             catalog.setFilter('decade', catalog.state.decade === d ? G.ALL : d);
             $('.controls').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
@@ -121,9 +124,10 @@
     return parseInt(String(data.count).replace(/[^0-9]/g, ''), 10);
   }
 
-  // 右側慢慢轉的黑膠唱片（反光固定不動，只有唱片在轉）；標籤上四條線是四條路線的顏色
+  // 右側慢慢轉的黑膠唱片（反光固定不動，只有唱片在轉）；標籤上的彩色細線是各條路線的顏色
   function buildVinyl() {
-    const stripes = G.LINES.map((l, i) => `<rect x="-100" y="${-13 + i * 6.5}" width="200" height="5.5" fill="${l.color}"/>`).join('');
+    const band = 30 / G.LINES.length; // 不管幾條路線，彩色細線加起來都是 30 單位高
+    const stripes = G.LINES.map((l, i) => `<rect x="-100" y="${(-15 + i * band).toFixed(2)}" width="200" height="${(band - 0.8).toFixed(2)}" fill="${l.color}"/>`).join('');
     const disc = h('div', { class: 'vinyl-disc' });
     disc.innerHTML = `
       <svg class="vinyl-label" viewBox="-100 -100 200 200" aria-hidden="true">
@@ -182,7 +186,7 @@
     for (const b of tall) {
       extras += `<circle class="beacon" cx="${r(b.x + b.w / 2)}" cy="${r(b.y - 6)}" r="3.5" style="--delay:-${(rand() * 2.4).toFixed(1)}s"/>`;
     }
-    // 霓虹招牌：四條路線的顏色
+    // 霓虹招牌：各條路線的顏色
     tall.slice(-(G.LINES.length + 1), -1).forEach((b, i) => {
       extras += `<rect class="neon" x="${r(b.x + 8)}" y="${r(b.y + 26)}" width="14" height="70" rx="3" stroke="${G.LINES[i % G.LINES.length].color}"/>`;
     });
@@ -249,7 +253,7 @@
         h('p', { class: 'stamp-card' },
           h('span', { class: 'stamp-dots', 'aria-hidden': 'true' },
             G.LINES.map((l) => h('i', { class: stamps[l.id] ? 'on' : null, style: `--c:${l.color}` }))),
-          done ? '四站集章完成，全線制霸！' : `集章 ${visited} / ${G.LINES.length}：到過的車站會在車票上蓋章`),
+          done ? `${G.LINES.length} 站集章完成，全線制霸！` : `集章 ${visited} / ${G.LINES.length}：到過的車站會在車票上蓋章`),
       ),
       h('ul', { class: 'tickets' }, tickets),
     );

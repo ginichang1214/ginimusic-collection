@@ -452,6 +452,11 @@ footer a { color: var(--focus); }
 .footer-stations a:hover { text-decoration: underline; }
 .footer-stations span[aria-current] { text-decoration: underline; text-underline-offset: 4px; }
 
+@media (min-width: 901px) {
+  /* 寬螢幕時分頁放不下就換行，不用橫向捲動 */
+  .station-tabs ul { flex-wrap: wrap; overflow: visible; }
+}
+
 @media (max-width: 900px) {
   /* 看板變窄時只留年份和歌名，年份改用路線顏色 */
   .board-row { grid-template-columns: auto 1fr; gap: 10px; }

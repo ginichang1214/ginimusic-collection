@@ -8,10 +8,9 @@
   const TRACKS = window.GROOVE_TRACKS || [];
   const ALL = '全部';
   const MOODS = ['夜晚', '夏日', '都會', '戀愛', '兜風', '派對'];
-  const YEAR_MIN = 1960;
+  // 年份範圍：爵士站有 1930 年代的錄音，所以下限放到 1920
+  const YEAR_MIN = 1920;
   const YEAR_MAX = 2026;
-  const DECADES = [];
-  for (let d = YEAR_MIN; d <= YEAR_MAX; d += 10) DECADES.push(d);
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const lineById = Object.fromEntries(LINES.map((l) => [l.id, l]));
 
@@ -48,6 +47,11 @@
 
   const decadeOf = (year) => Math.floor(year / 10) * 10;
   const decadeLabel = (d) => (d < 2000 ? `${String(d).slice(2)} 年代` : `${d} 年代`);
+  // 所有歌出現過的年代（由舊到新），路線圖和篩選按鈕只列有歌的年代
+  const decadesIn = (list) => [...new Set(list.map((t) => decadeOf(t.year)))].sort((a, b) => a - b);
+  const DECADES = decadesIn(TRACKS.filter((t) => t.year >= YEAR_MIN && t.year <= YEAR_MAX));
+  // 路線圖上的短標籤：'60s'、'00s'；如果 1920 和 2020 年代都有歌，1920 年代就寫完整的 1920s
+  const decadeShort = (d) => (d < 2000 && DECADES.includes(d + 100) ? `${d}s` : `${String(d).slice(2)}s`);
   const same = (a, b) => a.toLowerCase() === b.toLowerCase();
 
   // 標上語言，瀏覽器才會用對的字型（日文漢字和中文字形不一樣）
@@ -87,6 +91,11 @@
     requestAnimationFrame(() => {
       const on = list.querySelector('[aria-current]');
       if (on && list.scrollWidth > list.clientWidth) list.scrollLeft = on.parentElement.offsetLeft - 16;
+      // 寬螢幕上分頁可能排成兩行：把分頁的高度交給主視覺，讓標題自動往下讓位
+      const host = nav.parentElement;
+      if (host && 'ResizeObserver' in window) {
+        new ResizeObserver(() => host.style.setProperty('--tabs-h', `${nav.offsetHeight + 12}px`)).observe(nav);
+      }
     });
     return nav;
   }
@@ -337,8 +346,8 @@
       },
       decade: {
         label: '年代',
-        allLabel: `${YEAR_MIN}–${YEAR_MAX}`,
-        options: () => DECADES.map((d) => ({ value: d, label: decadeLabel(d), count: countBy((t) => decadeOf(t.year) === d) })),
+        allLabel: `${decadesIn(tracks)[0] || YEAR_MIN}–${YEAR_MAX}`,
+        options: () => decadesIn(tracks).map((d) => ({ value: d, label: decadeLabel(d), count: countBy((t) => decadeOf(t.year) === d) })),
         test: (t, v) => decadeOf(t.year) === v,
       },
     };
@@ -527,6 +536,7 @@
     seeded,
     decadeOf,
     decadeLabel,
+    decadeShort,
     stationTabs,
     footerStations,
     getStamps,

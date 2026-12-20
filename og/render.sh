@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# 重新產生五張分享預覽圖（1200 × 630 PNG），需要 Microsoft Edge。
+# 重新產生所有分享預覽圖（1200 × 630 PNG），需要 Microsoft Edge。
 # 用法：在專案根目錄執行  bash og/render.sh
-# 台北站、紐奧良站、亞特蘭大站直接截各站頁面（網址加 ?og 會切成預覽圖模式），要先開本機伺服器：
+# 東京站以外的車站直接截各站頁面（網址加 ?og 會切成預覽圖模式），要先開本機伺服器：
 #   python -m http.server 5173
 set -euo pipefail
 
@@ -32,11 +32,11 @@ shoot og-image.png "$(template groove-station.html)"
 # TOKYO NIGHTS 東京站：黃昏城市（日文小字：シティポップ・コレクション）
 shoot tokyo-nights/og-image.png "$(template tokyo-nights.html "e=%E3%82%B7%E3%83%86%E3%82%A3%E3%83%9D%E3%83%83%E3%83%97%E3%83%BB%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3&t=TOKYO%20NIGHTS&s=%E6%9D%B1%E4%BA%AC%E7%AB%99&l=1960%20%E2%80%94%202026%20%C2%B7%20%E6%97%A5%E6%9C%AC%20City%20Pop")"
 
-# 其他三站：直接截車站頁面的主視覺
+# 其他車站：直接截車站頁面的主視覺
 if curl -s -o /dev/null "$SERVER/"; then
-  for dir in taipei-image funk-soul-train hiphop-rnb-town; do
+  for dir in taipei-image funk-soul-train hiphop-rnb-town swing-street house-party; do
     shoot "$dir/og-image.png" "$SERVER/$dir/?og"
   done
 else
-  echo "沒有偵測到 $SERVER，跳過台北站、紐奧良站、亞特蘭大站（先執行 python -m http.server 5173）"
+  echo "沒有偵測到 $SERVER，跳過東京站以外的車站（先執行 python -m http.server 5173）"
 fi

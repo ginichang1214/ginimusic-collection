@@ -9,7 +9,8 @@
   isolation: isolate;
   overflow: hidden;
   min-height: clamp(640px, 96vh, 920px);
-  padding: clamp(84px, 12vh, 124px) 16px 0;
+  /* 上方的車站分頁在寬螢幕可能排成兩行，所以至少留出分頁的高度 */
+  padding: max(clamp(84px, 12vh, 124px), calc(var(--tabs-h, 0px) + 28px)) 16px 0;
   text-align: center;
 }
 .hero-art { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
@@ -483,6 +484,203 @@ body[data-line="atlanta"] .hero-art::after { /* 底部淡入頁面底色 */
 }
 
 /* ================================================================
+   5 紐約站：裝飾藝術風的金色放射光、曼哈頓夜景、紅色霓虹，底下一架可以彈的鋼琴
+   ================================================================ */
+body[data-line="newyork"] {
+  --night: #0b0b14;
+  --night-2: #16162a;
+  --muted: #c4bfd6;
+  --chip-on: #ff5a5f;
+  --chip-on-text: #12060a;
+  --focus: #e9c46a;
+  --eyebrow: #e9c46a;
+  --font-title: "Limelight", var(--font-display);
+  --title-size: clamp(2.6rem, 8.4vw, 6rem);
+  --btn: linear-gradient(90deg, #f6e0a4, #e9c46a, #d4a03c);
+  --btn-text: #1a1206;
+  --btn-glow: rgba(233, 196, 106, 0.6);
+  --lead: #f4efe2;
+}
+body[data-line="newyork"] .hero {
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 100%, rgba(233, 196, 106, 0.22), transparent 70%),
+    linear-gradient(180deg, #05060c 0%, #0b1026 46%, #191632 78%, #241a2c 100%);
+}
+body[data-line="newyork"] .hero h1 {
+  color: #f6e0a4;
+  letter-spacing: 0.04em;
+  text-shadow: 0 0 18px rgba(233, 196, 106, 0.45), 0 3px 0 #6b4a12;
+}
+.deco-rays { /* 裝飾藝術風的放射線，從地平線往上散開 */
+  position: absolute;
+  left: 50%;
+  bottom: 92px;
+  width: 1800px;
+  height: 900px;
+  transform: translateX(-50%);
+  background: repeating-conic-gradient(from -90deg at 50% 100%, rgba(233, 196, 106, 0.16) 0deg 0.8deg, transparent 0.8deg 5deg);
+  -webkit-mask-image: radial-gradient(ellipse 50% 100% at 50% 100%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(ellipse 50% 100% at 50% 100%, #000 30%, transparent 75%);
+}
+.ny-city { position: absolute; left: 0; bottom: 92px; width: 100%; height: clamp(200px, 24vw, 340px); }
+.ny-city .far { fill: #161a33; }
+.ny-city .towers,
+.ny-city .near { fill: #0c0e1c; }
+.ny-city .wins { fill: #f3cf7a; opacity: 0.8; }
+.ny-city .lit-top { fill: #e9c46a; filter: url(#ny-glow); }
+.ny-city .deco { fill: none; stroke: #e9c46a; stroke-width: 2.5; filter: url(#ny-glow); }
+.neon-sign { position: absolute; right: clamp(10px, 8vw, 140px); top: 26%; width: clamp(36px, 4.4vw, 62px); }
+.neon-letters text {
+  font-family: "Limelight", serif;
+  font-size: 52px;
+  text-anchor: middle;
+  fill: #ffe0e0;
+  stroke: #ff3b4a;
+  stroke-width: 1;
+  filter: drop-shadow(0 0 4px #ff3b4a) drop-shadow(0 0 12px #ff3b4a);
+  animation: neon-flicker 7s infinite;
+}
+@keyframes neon-flicker {
+  0%, 18%, 22%, 62%, 64%, 100% { opacity: 1; }
+  20%, 63% { opacity: 0.35; }
+}
+/* 鋼琴：白鍵平均排開，黑鍵依前面有幾個白鍵算出位置 */
+.piano {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  z-index: 2;
+  width: min(760px, calc(100% - 24px));
+  height: 78px;
+  padding: 6px 6px 0;
+  transform: translateX(-50%);
+  border-radius: 10px 10px 4px 4px;
+  background: linear-gradient(#2a1a12, #140c08);
+  box-shadow: 0 -3px 0 #e9c46a, 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+.piano-whites { display: flex; gap: 2px; height: 100%; }
+.piano .key { padding: 0; border: 0; cursor: pointer; transition: background 0.12s, box-shadow 0.12s; }
+.piano .key.white {
+  flex: 1;
+  height: 100%;
+  border-radius: 0 0 5px 5px;
+  background: linear-gradient(#f7f3ea, #e5dccb);
+  box-shadow: inset 0 -4px 0 #cbbf9f;
+}
+.piano-blacks { position: absolute; left: 6px; right: 6px; top: 6px; height: 58%; pointer-events: none; }
+.piano .key.black {
+  position: absolute;
+  top: 0;
+  left: calc(var(--i) * (100% / var(--whites)) - (100% / var(--whites)) * 0.3);
+  width: calc((100% / var(--whites)) * 0.6);
+  height: 100%;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(#2b2b33, #0b0b10);
+  pointer-events: auto;
+}
+.piano .key.white.is-down,
+.piano .key.white.is-ghost { background: linear-gradient(#fff0c4, #e9c46a); box-shadow: 0 0 18px rgba(233, 196, 106, 0.8); }
+.piano .key.black.is-down,
+.piano .key.black.is-ghost { background: linear-gradient(#ff9a9e, #ff5a5f); box-shadow: 0 0 16px rgba(255, 90, 95, 0.8); }
+.piano-hint { position: absolute; right: 8px; top: -26px; color: #e9c46a; font-size: 0.8rem; letter-spacing: 0.1em; }
+
+/* ================================================================
+   6 倫敦站：泰晤士河夜景、會轉的倫敦眼、跟著 124 BPM 掃動的雷射
+   ================================================================ */
+body[data-line="london"] {
+  --night: #06090a;
+  --night-2: #121a1c;
+  --muted: #b8c7c2;
+  --chip-on: #7cf06a;
+  --chip-on-text: #06090a;
+  --focus: #7cf06a;
+  --eyebrow: #ff4fd8;
+  --font-title: "Audiowide", var(--font-display);
+  --title-size: clamp(2.6rem, 8.4vw, 6rem);
+  --btn: linear-gradient(90deg, #7cf06a, #41e1ff, #ff4fd8);
+  --btn-text: #06090a;
+  --btn-glow: rgba(124, 240, 106, 0.55);
+  --lead: #eaf7f2;
+}
+body[data-line="london"] .hero {
+  --aim: 0deg;
+  background: linear-gradient(180deg, #040607 0%, #0a1214 40%, #121a2a 75%, #1a1030 100%);
+}
+body[data-line="london"] .hero h1 {
+  background: linear-gradient(180deg, #f2fff0 10%, #7cf06a 55%, #41e1ff 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 18px rgba(124, 240, 106, 0.45)) drop-shadow(0 4px 0 rgba(0, 0, 0, 0.6));
+}
+.lasers { position: absolute; inset: 0; mix-blend-mode: screen; }
+.laser { position: absolute; bottom: 120px; left: var(--x); width: 0; height: 0; transform: rotate(var(--aim)); transition: transform 0.6s ease-out; }
+.laser i {
+  position: absolute;
+  left: -1.5px;
+  bottom: 0;
+  width: 3px;
+  height: 1400px;
+  transform-origin: 50% 100%;
+  transform: rotate(var(--base));
+  background: linear-gradient(to top, var(--c), transparent 80%);
+  box-shadow: 0 0 10px var(--c), 0 0 24px var(--c);
+  opacity: 0.75;
+  animation: laser-sweep var(--d) ease-in-out infinite alternate, beat 0.484s steps(1) infinite;
+}
+@keyframes laser-sweep {
+  from { transform: rotate(calc(var(--base) - 14deg)); }
+  to { transform: rotate(calc(var(--base) + 14deg)); }
+}
+@keyframes beat {
+  0% { opacity: 0.9; }
+  50% { opacity: 0.45; }
+}
+.beat-glow { /* 大鼓每一拍，地平線的光就亮一下（124 BPM） */
+  position: absolute;
+  left: 50%;
+  bottom: 70px;
+  width: 1000px;
+  height: 420px;
+  transform: translateX(-50%);
+  background: radial-gradient(ellipse at 50% 100%, rgba(124, 240, 106, 0.3), transparent 65%);
+  animation: kick 0.484s ease-out infinite;
+}
+@keyframes kick {
+  0% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+.ldn-city { position: absolute; left: 0; bottom: 70px; width: 100%; height: clamp(230px, 30vw, 400px); }
+.ldn-city .far { fill: #111a1e; }
+.ldn-city .landmarks { fill: #0a1013; }
+.ldn-city .wins { fill: #ffe9a8; opacity: 0.7; }
+.ldn-city .clock { fill: #ffe9a8; filter: drop-shadow(0 0 6px #ffe9a8); }
+.ldn-city .bridge-deck { stroke: #0a1013; }
+.ldn-city .shard-glass { fill: rgba(65, 225, 255, 0.18); }
+.ldn-city .eye-wheel { stroke: #c9f7ff; transform-box: fill-box; transform-origin: center; animation: eye-spin 90s linear infinite; }
+.ldn-city .eye-spokes { stroke: rgba(201, 247, 255, 0.35); stroke-width: 1.2; }
+.ldn-city .eye-pods { fill: #7cf06a; stroke: none; filter: drop-shadow(0 0 4px #7cf06a); }
+.ldn-city .eye-hub { fill: #c9f7ff; }
+.ldn-city .eye-legs { stroke: #1a2a30; }
+@keyframes eye-spin { to { transform: rotate(360deg); } }
+.thames {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 70px;
+  background: linear-gradient(#0b1418, var(--night));
+}
+.thames::before { /* 河面上的倒影 */
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(180deg, rgba(124, 240, 106, 0.45) 0 2px, transparent 2px 8px, rgba(255, 79, 216, 0.35) 8px 10px, transparent 10px 16px);
+  -webkit-mask-image: radial-gradient(45% 100% at 50% 0%, #000, transparent);
+  mask-image: radial-gradient(45% 100% at 50% 0%, #000, transparent);
+}
+
+/* ================================================================
    分享預覽圖模式（網址加 ?og）：只留主視覺，剛好 1200 × 630
    ================================================================ */
 body.og { overflow: hidden; }
@@ -515,6 +713,10 @@ body.og .lr-shadow { animation: none; transform: scaleX(0.84); }
   .lr-body,
   .lr-shadow,
   .gh-scene .fronds,
+  .neon-letters text,
+  .laser i,
+  .beat-glow,
+  .ldn-city .eye-wheel,
   .mrt-train,
   .t101 .lit,
   .marquee-track { animation: none; }
