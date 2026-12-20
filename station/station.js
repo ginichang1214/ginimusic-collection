@@ -322,69 +322,134 @@
     return piano;
   }
 
-  // 倫敦：泰晤士河畔的天際線，大笨鐘、倫敦眼（慢慢轉）、塔橋、碎片大廈
+  // 倫敦：泰晤士河畔的夜景。主角是打上金色燈光的大笨鐘和倫敦塔橋，
+  // 旁邊是慢慢轉的倫敦眼和碎片大廈，河面上有地標的倒影
   function londonSkyline() {
     const rand = G.seeded(88);
     const W = 1600;
-    const H = 440;
+    const H = 520; // 0–440 是城市，440–520 是泰晤士河
+    const r1 = (n) => n.toFixed(1);
     let far = '';
     let wins = '';
     for (let x = 0; x < W;) {
       const w = 50 + rand() * 90;
-      const hgt = 60 + rand() * 110;
-      far += `<rect x="${x.toFixed(0)}" y="${(H - hgt).toFixed(0)}" width="${w.toFixed(0)}" height="${hgt.toFixed(0)}"/>`;
-      for (let wy = H - hgt + 12; wy < H - 10; wy += 15) {
+      const hgt = 50 + rand() * 100;
+      far += `<rect x="${r1(x)}" y="${r1(440 - hgt)}" width="${r1(w)}" height="${r1(hgt)}"/>`;
+      for (let wy = 440 - hgt + 12; wy < 430; wy += 15) {
         for (let wx = x + 8; wx < x + w - 10; wx += 12) {
-          if (rand() > 0.74) wins += `<rect x="${wx.toFixed(0)}" y="${wy.toFixed(0)}" width="4" height="6"/>`;
+          if (rand() > 0.76) wins += `<rect x="${r1(wx)}" y="${r1(wy)}" width="4" height="6"/>`;
         }
       }
       x += w + 6 + rand() * 10;
     }
+
     // 倫敦眼：輪框、輻條和 32 個座艙，整個輪子慢慢轉
     let spokes = '';
     let pods = '';
     for (let i = 0; i < 32; i++) {
       const a = (i / 32) * Math.PI * 2;
-      const x = Math.cos(a) * 150;
-      const y = Math.sin(a) * 150;
-      if (i % 2 === 0) spokes += `<line x1="0" y1="0" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}"/>`;
-      pods += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5"/>`;
+      const x = Math.cos(a) * 130;
+      const y = Math.sin(a) * 130;
+      if (i % 2 === 0) spokes += `<line x1="0" y1="0" x2="${r1(x)}" y2="${r1(y)}"/>`;
+      pods += `<circle cx="${r1(x)}" cy="${r1(y)}" r="4.5"/>`;
     }
     const eye = `
-      <g transform="translate(560 250)">
+      <g transform="translate(240 280)">
         <g class="eye-wheel">
-          <circle r="150" fill="none" stroke-width="4"/>
-          <circle r="140" fill="none" stroke-width="1.5"/>
+          <circle r="130" fill="none" stroke-width="4"/>
+          <circle r="121" fill="none" stroke-width="1.5"/>
           <g class="eye-spokes">${spokes}</g>
           <g class="eye-pods">${pods}</g>
         </g>
-        <circle r="10" class="eye-hub"/>
-        <path d="M-60 190 L0 0 L60 190" fill="none" stroke-width="7" class="eye-legs"/>
+        <circle r="9" class="eye-hub"/>
+        <path d="M-52 160 L0 0 L52 160" fill="none" stroke-width="7" class="eye-legs"/>
       </g>`;
-    // 大笨鐘（伊莉莎白塔）：塔身、亮著的鐘面、尖頂
+
+    // 國會大廈：一排打上燈光的哥德式尖塔
+    let palace = `<rect x="500" y="352" width="230" height="88"/>`;
+    for (let x = 506; x < 726; x += 18) palace += `<polygon points="${x},352 ${x + 6},330 ${x + 12},352"/>`;
+    let palaceWins = '';
+    for (let x = 512; x < 724; x += 14) palaceWins += `<rect x="${x}" y="368" width="5" height="12"/><rect x="${x}" y="398" width="5" height="12"/>`;
+
+    // 大笨鐘（伊莉莎白塔）：金色塔身、發光的鐘面、鐘樓、尖頂
+    let bbLines = '';
+    for (let x = 448; x <= 492; x += 8) bbLines += `<rect x="${x}" y="168" width="1.6" height="272"/>`;
     const bigBen = `
-      <rect x="300" y="150" width="46" height="290"/>
-      <rect x="294" y="110" width="58" height="48"/>
-      <circle class="clock" cx="323" cy="134" r="17"/>
-      <path d="M294 110 L323 40 L352 110 Z"/>
-      <rect x="321.5" y="10" width="3" height="34"/>
-      <rect x="150" y="330" width="150" height="110"/><rect x="346" y="320" width="120" height="120"/>`;
-    // 塔橋：兩座哥德式塔樓和上方走道
+      <g class="bigben">
+        <rect class="lit" x="440" y="154" width="60" height="286"/>
+        <g class="detail">${bbLines}</g>
+        <rect class="lit" x="430" y="92" width="80" height="66"/>
+        <polygon class="lit-dark" points="430,92 436,74 442,92"/><polygon class="lit-dark" points="498,92 504,74 510,92"/>
+        <circle class="clock-face" cx="470" cy="125" r="25"/>
+        <circle cx="470" cy="125" r="20" fill="none" stroke="#7a5428" stroke-width="1.5"/>
+        <path d="M470 125 L470 110 M470 125 L481 129" stroke="#3a2a14" stroke-width="2.4" stroke-linecap="round"/>
+        <rect class="lit" x="440" y="60" width="60" height="34"/>
+        <g class="detail"><rect x="448" y="66" width="7" height="22" rx="3.5"/><rect x="462" y="66" width="7" height="22" rx="3.5"/><rect x="476" y="66" width="7" height="22" rx="3.5"/><rect x="489" y="66" width="5" height="22" rx="2.5"/></g>
+        <polygon class="lit-dark" points="436,60 504,60 470,8"/>
+        <rect class="lit-dark" x="468.6" y="0" width="2.8" height="12"/>
+      </g>`;
+
+    // 倫敦塔橋：兩座哥德式塔樓、上方發藍光的玻璃走道、兩側的吊索和橋面
+    const tower = (cx) => `
+      <rect class="pier" x="${cx - 38}" y="330" width="76" height="110"/>
+      <rect class="lit" x="${cx - 32}" y="196" width="64" height="244"/>
+      <polygon class="lit-dark" points="${cx - 32},196 ${cx + 32},196 ${cx},146"/>
+      <rect class="lit" x="${cx - 36}" y="176" width="12" height="28"/><polygon class="lit-dark" points="${cx - 36},176 ${cx - 30},158 ${cx - 24},176"/>
+      <rect class="lit" x="${cx + 24}" y="176" width="12" height="28"/><polygon class="lit-dark" points="${cx + 24},176 ${cx + 30},158 ${cx + 36},176"/>
+      <g class="detail"><rect x="${cx - 16}" y="232" width="10" height="26" rx="5"/><rect x="${cx + 6}" y="232" width="10" height="26" rx="5"/>
+        <rect x="${cx - 16}" y="282" width="10" height="26" rx="5"/><rect x="${cx + 6}" y="282" width="10" height="26" rx="5"/></g>`;
+    // 塔橋以河岸為基準縮小一點，塔頂才不會擋到主視覺的按鈕
     const bridge = `
-      <rect x="860" y="250" width="38" height="190"/><rect x="1010" y="250" width="38" height="190"/>
-      <path d="M856 250 L879 205 L902 250 Z"/><path d="M1006 250 L1029 205 L1052 250 Z"/>
-      <rect x="898" y="268" width="112" height="9"/>
-      <path class="bridge-deck" d="M760 380 Q879 330 898 360 L1010 360 Q1029 330 1150 380" fill="none" stroke-width="5"/>`;
+      <g class="towerbridge" transform="translate(980 440) scale(0.86) translate(-980 -440)">
+        <path class="chain" d="M846 214 Q790 300 690 336"/>
+        <path class="chain" d="M1114 214 Q1170 300 1270 336"/>
+        <rect class="deck" x="680" y="336" width="600" height="12"/>
+        <rect class="walkway" x="902" y="210" width="156" height="9"/>
+        <rect class="walkway" x="902" y="226" width="156" height="6"/>
+        ${tower(870)}${tower(1090)}
+        <g class="deck-lights">${'__DECK__'}</g>
+      </g>`;
+    let deckLights = '';
+    for (let x = 692; x < 1276; x += 18) deckLights += `<circle cx="${x}" cy="342" r="2"/>`;
+    const bridgeSvg = bridge.replace('__DECK__', deckLights);
+
     // 碎片大廈：細長的玻璃金字塔
     const shard = `
-      <path d="M1240 440 L1300 30 L1312 60 L1360 440 Z"/>
-      <path class="shard-glass" d="M1300 30 L1312 60 L1330 440 L1300 440 Z"/>`;
+      <path d="M1350 440 L1402 60 L1412 86 L1452 440 Z"/>
+      <path class="shard-glass" d="M1402 60 L1412 86 L1426 440 L1402 440 Z"/>`;
+
+    // 泰晤士河：水面和地標的倒影（每一條會慢慢閃爍，像波光）
+    let ripples = '';
+    const ripple = (x0, x1, color, n) => {
+      for (let i = 0; i < n; i++) {
+        const y = 448 + i * 8;
+        const shrink = i * 3;
+        ripples += `<rect class="ripple" x="${x0 + shrink + rand() * 6}" y="${y}" width="${Math.max(6, x1 - x0 - shrink * 2)}" height="2.5" fill="${color}" style="animation-delay:-${(rand() * 3).toFixed(2)}s"/>`;
+      }
+    };
+    ripple(440, 500, '#ffd98a', 9);
+    ripple(858, 912, '#ffd98a', 9);
+    ripple(1048, 1102, '#ffd98a', 9);
+    ripple(914, 1046, '#8fd3ff', 6);
+    ripple(200, 280, '#7cf06a', 6);
+    ripple(1360, 1440, '#41e1ff', 5);
+
     return `
       <svg class="ldn-city" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="ldn-stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset="0.45" stop-color="#d9a75a"/><stop offset="1" stop-color="#6b4722"/></linearGradient>
+          <linearGradient id="ldn-river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1a1f"/><stop offset="1" stop-color="#06090a"/></linearGradient>
+          <filter id="ldn-glow" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+        </defs>
         <g class="far">${far}</g>
         <g class="wins">${wins}</g>
-        <g class="landmarks">${bigBen}${bridge}${shard}</g>
+        <g class="shard">${shard}</g>
         ${eye}
+        <g class="palace">${palace}<g class="palace-wins">${palaceWins}</g></g>
+        ${bigBen}
+        ${bridgeSvg}
+        <rect x="0" y="440" width="${W}" height="${H - 440}" fill="url(#ldn-river)"/>
+        <g class="ripples">${ripples}</g>
       </svg>`;
   }
 
@@ -470,7 +535,6 @@
       });
       art.append(h('div', { class: 'stars' }), lasers, h('div', { class: 'beat-glow' }));
       art.insertAdjacentHTML('beforeend', londonSkyline());
-      art.append(h('div', { class: 'thames' }));
       // 滑鼠在主視覺上移動時，雷射往滑鼠的方向偏
       hero.addEventListener('pointermove', (e) => {
         if (e.pointerType !== 'mouse') return;

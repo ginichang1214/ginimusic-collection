@@ -650,34 +650,36 @@ body[data-line="london"] .hero h1 {
   0% { opacity: 1; }
   100% { opacity: 0.4; }
 }
-.ldn-city { position: absolute; left: 0; bottom: 70px; width: 100%; height: clamp(230px, 30vw, 400px); }
-.ldn-city .far { fill: #111a1e; }
-.ldn-city .landmarks { fill: #0a1013; }
-.ldn-city .wins { fill: #ffe9a8; opacity: 0.7; }
-.ldn-city .clock { fill: #ffe9a8; filter: drop-shadow(0 0 6px #ffe9a8); }
-.ldn-city .bridge-deck { stroke: #0a1013; }
+.ldn-city { position: absolute; left: 0; bottom: 0; width: 100%; height: clamp(270px, 32.5vw, 640px); } /* 32.5vw = 依畫面寬度等比例，大笨鐘頂端不會被切掉 */
+.ldn-city .far,
+.ldn-city .shard { fill: #0e171b; }
+.ldn-city .wins { fill: #ffe9a8; opacity: 0.6; }
 .ldn-city .shard-glass { fill: rgba(65, 225, 255, 0.18); }
+/* 大笨鐘、國會大廈、塔橋：打上金色泛光燈 */
+.ldn-city .lit { fill: url(#ldn-stone); }
+.ldn-city .lit-dark { fill: #8a5f2c; }
+.ldn-city .detail { fill: rgba(58, 34, 10, 0.5); }
+.ldn-city .palace { fill: url(#ldn-stone); opacity: 0.85; }
+.ldn-city .palace-wins { fill: #fff3c4; }
+.ldn-city .clock-face { fill: #fff6d6; filter: url(#ldn-glow); }
+.ldn-city .bigben,
+.ldn-city .towerbridge { filter: drop-shadow(0 0 14px rgba(255, 200, 110, 0.35)); }
+.ldn-city .pier { fill: #182126; }
+.ldn-city .deck { fill: #22303a; }
+.ldn-city .chain { fill: none; stroke: #8fd3ff; stroke-width: 5; filter: url(#ldn-glow); }
+.ldn-city .walkway { fill: #8fd3ff; filter: url(#ldn-glow); }
+.ldn-city .deck-lights { fill: #ffe9a8; }
 .ldn-city .eye-wheel { stroke: #c9f7ff; transform-box: fill-box; transform-origin: center; animation: eye-spin 90s linear infinite; }
 .ldn-city .eye-spokes { stroke: rgba(201, 247, 255, 0.35); stroke-width: 1.2; }
 .ldn-city .eye-pods { fill: #7cf06a; stroke: none; filter: drop-shadow(0 0 4px #7cf06a); }
 .ldn-city .eye-hub { fill: #c9f7ff; }
 .ldn-city .eye-legs { stroke: #1a2a30; }
 @keyframes eye-spin { to { transform: rotate(360deg); } }
-.thames {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 70px;
-  background: linear-gradient(#0b1418, var(--night));
-}
-.thames::before { /* 河面上的倒影 */
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(180deg, rgba(124, 240, 106, 0.45) 0 2px, transparent 2px 8px, rgba(255, 79, 216, 0.35) 8px 10px, transparent 10px 16px);
-  -webkit-mask-image: radial-gradient(45% 100% at 50% 0%, #000, transparent);
-  mask-image: radial-gradient(45% 100% at 50% 0%, #000, transparent);
+/* 河面上的倒影：一條一條慢慢閃爍 */
+.ldn-city .ripple { opacity: 0.55; animation: ripple 3s ease-in-out infinite; }
+@keyframes ripple {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 0.15; }
 }
 
 /* ================================================================
@@ -695,6 +697,7 @@ body.og .lr-body { animation: none; transform: rotate(-13deg); } /* 預覽圖停
 body.og .lr-shadow { animation: none; transform: scaleX(0.84); }
 
 @media (max-width: 640px) {
+  .ldn-city { width: calc(100% + 48px); } /* 手機畫面往左挪一點，大笨鐘和塔橋都看得到 */
   .t101 { left: 86%; height: min(60%, 500px); }
   .lowrider { transform: translateX(-50%); width: min(340px, 86vw); }
   .palms-mobile { display: inline; }
@@ -717,6 +720,7 @@ body.og .lr-shadow { animation: none; transform: scaleX(0.84); }
   .laser i,
   .beat-glow,
   .ldn-city .eye-wheel,
+  .ldn-city .ripple,
   .mrt-train,
   .t101 .lit,
   .marquee-track { animation: none; }
