@@ -12,7 +12,7 @@
 | SWING STREET | 紐約站 | Jazz | https://ginichang1214.github.io/ginimusic-collection/swing-street/ |
 | HOUSE PARTY | 倫敦站 | House、Garage | https://ginichang1214.github.io/ginimusic-collection/house-party/ |
 
-目前收錄 361 首：東京站 42、台北站 97、紐奧良站 68、亞特蘭大站 81、紐約站 36、倫敦站 37。
+目前收錄 668 首：東京站 88、台北站 103、紐奧良站 106、亞特蘭大站 220、紐約站 87、倫敦站 64。其中 307 首是從 Gini 自己的 YouTube Music 歌單「Gini's list」前 600 首挑出來的私房選曲。
 
 ## 網站上有什麼
 
