@@ -242,7 +242,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kingo Hamada',
     year: 1982,
     album: "MIDNIGHT CRUISIN'",
-    moods: ['夜晚', '兜風'],
+    moods: ['夜晚', '兜風', 'Gini私藏'],
     note: '濃濃的 AOR 色彩，深夜開車的完美背景音樂。',
   },
 
@@ -449,7 +449,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Japanese City Pop',
     year: 2025,
     album: 'Plastic（プラスチック）',
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: '2025 年 12 月發行的新世代 City Pop，收錄在專輯《Plastic》。',
     youtube: 'https://music.youtube.com/watch?v=yeBXtMzXyqs',
   },
@@ -740,7 +740,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Crane',
     year: 2022,
     album: 'TALENT',
-    moods: ['戀愛', '都會'],
+    moods: ['戀愛', '都會', 'Gini私藏'],
     note: '首張專輯《TALENT》主打，MV 最早在經紀人的婚禮現場拍，賓客都不知情。',
   },
   {
@@ -1092,7 +1092,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Soft Lipa & JABBERLOOP',
     year: 2010,
     album: '月光',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '與日本爵士樂團 JABBERLOOP 合作，獲第 2 屆金音創作獎最佳嘻哈單曲。',
   },
   {
@@ -1534,7 +1534,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LINION',
     year: 2023,
     album: 'HIDEOUT',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: '收錄在 2023 年專輯《HIDEOUT》，也是 Netflix 影集《此時此刻》第一集片尾曲。',
   },
   {
@@ -1573,7 +1573,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Chang Chen-yue',
     year: 2025,
     album: '跟著感覺走',
-    moods: ['兜風', '夜晚'],
+    moods: ['兜風', '夜晚', 'Gini私藏'],
     note: '張震嶽包辦詞曲，拿下第 37 屆金曲獎最佳作曲人。',
   },
 
@@ -2044,7 +2044,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bruno Mars',
     year: 2016,
     album: '24K Magic',
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: '向 80 年代放克致敬，同名專輯拿下葛萊美年度專輯。',
   },
 
@@ -3081,7 +3081,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Frank Ocean',
     year: 2016,
     album: 'Blonde',
-    moods: ['夏日', '兜風'],
+    moods: ['夏日', '兜風', 'Gini私藏'],
     note: 'Pharrell 參與製作、Beyoncé 獻聲合音，串流平台上的長青曲。',
   },
   {
@@ -4579,7 +4579,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Crane',
     year: 2026,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: '用慵懶 R&B 寫新戀情的緊張與猶豫，7 月發行後衝上 KKBOX R&B 週榜第 3 名。',
   },
   {
@@ -4778,7 +4778,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Chingy feat. Janet Jackson',
     year: 2004,
     album: 'Powerballin\'',
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: '收錄在專輯《Powerballin\'》，Chingy 與 Janet Jackson 的輕快合作。',
   },
   {
@@ -4791,7 +4791,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Teyana Taylor',
     year: 2018,
     album: 'K.T.S.E.',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《K.T.S.E.》，絲滑慵懶的深夜 R&B。',
   },
   {
@@ -4804,7 +4804,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Adina Howard',
     year: 1995,
     album: 'Do You Wanna Ride?',
-    moods: ['夜晚', '派對'],
+    moods: ['夜晚', '派對', 'Gini私藏'],
     note: '收錄在專輯《Do You Wanna Ride?》，90 年代 R&B 的大膽經典。',
   },
   {
@@ -4817,7 +4817,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mariah Carey',
     year: 1995,
     album: 'Daydream',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Daydream》，柔滑的慢板情歌。',
   },
   {
@@ -4830,7 +4830,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Janet Jackson',
     year: 1997,
     album: 'The Velvet Rope',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《The Velvet Rope》，律動感十足的 R&B。',
   },
   {
@@ -4843,7 +4843,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Janet Jackson',
     year: 1986,
     album: 'Control',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Control》，溫柔深情的 80 年代慢歌。',
   },
   {
@@ -4856,7 +4856,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Lucy Pearl',
     year: 2000,
     album: 'Lucy Pearl',
-    moods: ['都會', '戀愛'],
+    moods: ['都會', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Lucy Pearl》，千禧年 R&B 經典。',
   },
   {
@@ -4869,7 +4869,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Will Smith',
     year: 1997,
     album: 'Big Willie Style',
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: '收錄在專輯《Big Willie Style》，90 年代流行嘻哈派對曲。',
   },
   {
@@ -4882,7 +4882,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'TLC',
     year: 1999,
     album: 'FanMail',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《FanMail》，溫柔又有力量的 R&B。',
   },
   {
@@ -4895,7 +4895,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Whitney Houston',
     year: 2002,
     album: 'Just Whitney',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Just Whitney》，輕盈的 R&B 小品。',
   },
   {
@@ -4908,7 +4908,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Allure',
     year: 1997,
     album: 'Allure',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Allure》，90 年代女子團體 R&B。',
   },
   {
@@ -4921,7 +4921,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Coko',
     year: 1999,
     album: 'Hot Coko',
-    moods: ['夏日', '戀愛'],
+    moods: ['夏日', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Hot Coko》，明亮暖心的 R&B。',
   },
   {
@@ -4934,7 +4934,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Donell Jones',
     year: 1999,
     album: 'Where I Wanna Be',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在同名專輯，90 年代末經典 R&B 情歌。',
   },
   {
@@ -4947,7 +4947,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mac Miller feat. Ariana Grande',
     year: 2016,
     album: 'The Divine Feminine',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: '收錄在專輯《The Divine Feminine》，甜蜜的對唱。',
   },
   {
@@ -4960,7 +4960,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tamia',
     year: 1998,
     album: 'Tamia',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Tamia》，細膩思念的 R&B 情歌。',
   },
   {
@@ -4973,7 +4973,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Amber Mark',
     year: 2023,
     album: 'Pretty Idea',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Pretty Idea》，輕盈的現代 R&B。',
   },
   {
@@ -4986,7 +4986,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Leon Thomas',
     year: 2025,
     album: 'MUTT Deluxe: HEEL',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在《MUTT Deluxe: HEEL》，新生代 R&B 情歌。',
   },
   {
@@ -4999,7 +4999,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Coi Leray',
     year: 2023,
     album: 'COI',
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: '收錄在專輯《COI》，改編自經典的派對嘻哈曲。',
   },
   {
@@ -5012,7 +5012,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bryson Tiller',
     year: 2015,
     album: 'T R A P S O U L',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《T R A P S O U L》，Trap-soul 代表作。',
   },
   {
@@ -5025,7 +5025,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Case & Joe',
     year: 1998,
     album: 'Rush Hour Soundtrack',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在《Rush Hour》電影原聲帶，90 年代 R&B 雙人合唱。',
   },
   {
@@ -5038,7 +5038,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MoKenStef',
     year: 1995,
     album: 'azz izz',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《azz izz》，90 年代新傑克搖擺 R&B。',
   },
   {
@@ -5051,7 +5051,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Braxtons',
     year: 1996,
     album: 'So Many Ways',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《So Many Ways》，慵懶的 90 年代 R&B。',
   },
   {
@@ -5064,7 +5064,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Aaliyah',
     year: 1994,
     album: 'Age Ain\'t Nothing but a Number',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Age Ain\'t Nothing but a Number》，翻唱 Isley Brothers。',
   },
   {
@@ -5077,7 +5077,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Alliance Ethnik feat. Vinia Mojica',
     year: 1995,
     album: 'Simple et funky',
-    moods: ['都會', '夏日'],
+    moods: ['都會', '夏日', 'Gini私藏'],
     note: '收錄在專輯《Simple et funky》，法式爵士嘻哈。',
   },
   {
@@ -5090,7 +5090,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Stanley Clarke & George Duke',
     year: 1990,
     album: 'The Clarke/Duke Project II',
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: '收錄在專輯《The Clarke/Duke Project II》，電貝斯與鍵盤的放克。',
   },
   {
@@ -5103,7 +5103,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'George Duke',
     year: 1977,
     album: 'From Me to You',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《From Me to You》，溫柔的鍵盤靈魂樂。',
   },
   {
@@ -5116,7 +5116,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Lutricia McNeal',
     year: 1997,
     album: 'My Side of Town',
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: '收錄在專輯《My Side of Town》，90 年代的輕快舞曲。',
   },
   {
@@ -5129,7 +5129,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mac Miller',
     year: 2018,
     album: 'Swimming',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《Swimming》，Mac Miller 低調又溫暖的律動。',
   },
   {
@@ -5142,7 +5142,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Eve',
     year: 1999,
     album: 'Let There Be Eve...Ruff Ryders\' First Lady',
-    moods: ['戀愛', '都會'],
+    moods: ['戀愛', '都會', 'Gini私藏'],
     note: '收錄在專輯《Let There Be Eve》，帶點憂傷的經典女嘻哈。',
   },
   {
@@ -5155,7 +5155,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Alina Baraz feat. Khalid',
     year: 2018,
     album: 'The Color Of You',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《The Color Of You》，飄浮感十足的電子 R&B。',
   },
   {
@@ -5168,7 +5168,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Macklemore & Ryan Lewis feat. Wanz',
     year: 2012,
     album: 'The Heist',
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: '收錄在專輯《The Heist》，逛二手店的搞怪派對嘻哈。',
   },
   {
@@ -5181,7 +5181,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Justin Timberlake feat. Jay-Z',
     year: 2013,
     album: 'The 20/20 Experience',
-    moods: ['都會', '派對'],
+    moods: ['都會', '派對', 'Gini私藏'],
     note: '收錄在專輯《The 20/20 Experience》，西裝筆挺的復古流行 R&B。',
   },
   {
@@ -5194,7 +5194,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Big Sean feat. E-40',
     year: 2014,
     album: 'Dark Sky Paradise',
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: '收錄在專輯《Dark Sky Paradise》，節奏洗腦的分手宣言。',
   },
   {
@@ -5207,7 +5207,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Crush feat. Anderson .Paak',
     year: 2019,
     album: 'K-POPS! (Music from and inspired by K-POPS! Motion Picture)',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '電影《K-POPS!》相關歌曲，韓式 R&B 加上 Anderson .Paak。',
   },
   {
@@ -5220,7 +5220,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DEAN feat. Anderson .Paak',
     year: 2019,
     album: 'Aftertaste',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '電影《K-POPS!》相關歌曲，慵懶滑順的韓系 R&B。',
   },
   {
@@ -5233,7 +5233,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kendrick Lamar feat. Wallie the Sensei, Siete7x & Roddy Ricch',
     year: 2024,
     album: 'GNX',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: '收錄在專輯《GNX》，洛杉磯味十足的重低音嘻哈。',
   },
   {
@@ -5246,7 +5246,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Nivea feat. Brian & Brandon Casey',
     year: 2002,
     album: 'Nivea',
-    moods: ['戀愛', '都會'],
+    moods: ['戀愛', '都會', 'Gini私藏'],
     note: '收錄在專輯《Nivea》，千禧年代的經典情歌 R&B。',
   },
   {
@@ -5259,7 +5259,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'T-Pain feat. Yung Joc',
     year: 2007,
     album: 'Epiphany',
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: '收錄在專輯《Epiphany》，Auto-Tune 風靡一時的夜店名曲。',
   },
   {
@@ -5272,7 +5272,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Pretty Ricky',
     year: 2007,
     album: 'Late Night Special',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Late Night Special》，深夜電話情歌。',
   },
   {
@@ -5285,7 +5285,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'J. Cole',
     year: 2011,
     album: 'Cole World: The Sideline Story',
-    moods: ['夏日', '兜風'],
+    moods: ['夏日', '兜風', 'Gini私藏'],
     note: '收錄在專輯《Cole World》，取樣輕快的流行嘻哈。',
   },
   {
@@ -5298,7 +5298,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'JAY-Z',
     year: 2001,
     album: 'The Blueprint',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《The Blueprint》，細膩情感的經典之作。',
   },
   {
@@ -5311,7 +5311,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Janet Jackson feat. Nelly',
     year: 2006,
     album: '20 Y.O.',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《20 Y.O.》，滑順性感的合作。',
   },
   {
@@ -5324,7 +5324,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kehlani',
     year: 2022,
     album: 'CRASH',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《CRASH》，深夜獨有的柔軟情歌。',
   },
   {
@@ -5337,7 +5337,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bobby Brown',
     year: 1988,
     album: 'Don\'t Be Cruel',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Don\'t Be Cruel》，新傑克搖擺時代的慢板情歌。',
   },
   {
@@ -5350,7 +5350,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Elle Varner feat. J. Cole',
     year: 2012,
     album: 'Perfectly Imperfect',
-    moods: ['戀愛', '夏日'],
+    moods: ['戀愛', '夏日', 'Gini私藏'],
     note: '收錄在專輯《Perfectly Imperfect》，清爽復古的靈魂 R&B。',
   },
   {
@@ -5363,7 +5363,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Weeknd',
     year: 2022,
     album: 'Dawn FM',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《Dawn FM》，致敬日本城市流行的復古電子 R&B。',
   },
   {
@@ -5376,7 +5376,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Justin Bieber',
     year: 2020,
     album: 'Changes',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Changes》，低調的當代 R&B 情歌。',
   },
   {
@@ -5389,7 +5389,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Ella Mai',
     year: 2018,
     album: 'Ella Mai',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Ella Mai》，微醺迷離的現代 R&B。',
   },
   {
@@ -5402,7 +5402,7 @@ window.GROOVE_TRACKS = [
     artistEn: '2Pac',
     year: 1998,
     album: 'Greatest Hits',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: '收錄在精選輯《Greatest Hits》，溫柔面的 2Pac 情歌。',
   },
   {
@@ -5415,7 +5415,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tuxedo',
     year: 2015,
     album: 'Tuxedo',
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: '收錄在專輯《Tuxedo》，現代 boogie funk 的代表作。',
   },
   {
@@ -5428,7 +5428,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bobby Caldwell',
     year: 1978,
     album: 'Bobby Caldwell',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在同名專輯，經典白人靈魂樂，常被嘻哈取樣。',
   },
   {
@@ -5441,7 +5441,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Major Lazer feat. MO & DJ Snake',
     year: 2015,
     album: 'Peace Is the Mission',
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: '收錄在專輯《Peace Is the Mission》，席捲全球的電舞流行。',
   },
   {
@@ -5454,7 +5454,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Metal Fingers',
     year: 2004,
     album: 'Special Herbs: The Box Set Vol. 0-9',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在《Special Herbs》系列，DOOM 製作的爵士取樣節拍。',
   },
   {
@@ -5467,7 +5467,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MINMI',
     year: 2004,
     album: 'Ai no Mi',
-    moods: ['夏日', '戀愛'],
+    moods: ['夏日', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Ai no Mi》，日本 R&B 嘻哈的代表情歌。',
   },
   {
@@ -5480,7 +5480,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'FORCE OF NATURE',
     year: 2004,
     album: 'samurai champloo music record impression',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在《Samurai Champloo Music Record: Impression》，慵懶的爵士嘻哈節奏。',
   },
   {
@@ -5493,7 +5493,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Free Nationals feat. Benny Sings',
     year: 2019,
     album: 'Free Nationals',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Free Nationals》，輕鬆律動的現代靈魂樂。',
   },
   {
@@ -5506,7 +5506,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Herb Alpert',
     year: 1979,
     album: 'Rise',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: '收錄在專輯《Rise》，滑順的都會爵士融合小品。',
   },
   {
@@ -5519,7 +5519,7 @@ window.GROOVE_TRACKS = [
     artistEn: '2 Chainz feat. Lil Wayne & Usher',
     year: 2016,
     album: 'Welcome 2 Collegrove',
-    moods: ['夜晚', '派對'],
+    moods: ['夜晚', '派對', 'Gini私藏'],
     note: '收錄在專輯《Welcome 2 Collegrove》，南方嘻哈搭上 R&B 唱腔。',
   },
   {
@@ -5532,7 +5532,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Freddie Gibbs & The Alchemist',
     year: 2025,
     album: 'Alfredo 2',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《Alfredo 2》，沉穩採樣節奏配上街頭敘事。',
   },
   {
@@ -5545,7 +5545,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Sabrina Carpenter',
     year: 2025,
     album: 'Man\'s Best Friend',
-    moods: ['派對', '戀愛'],
+    moods: ['派對', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Man\'s Best Friend》，帶迪斯可感的流行舞曲。',
   },
   {
@@ -5558,7 +5558,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Gap Band',
     year: 1980,
     album: 'The Gap Band II',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《The Gap Band II》，緩慢性感的經典放克慢歌。',
   },
   {
@@ -5571,7 +5571,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'B2K',
     year: 2002,
     album: 'B2K',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: '收錄在專輯《B2K》，千禧年男團的招牌 R&B 情歌。',
   },
   {
@@ -5584,7 +5584,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Cleo Sol',
     year: 2023,
     album: 'Rose in the Dark',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Rose in the Dark》，溫柔細緻的現代靈魂樂。',
   },
   {
@@ -5597,7 +5597,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Curtis Mayfield',
     year: 1980,
     album: 'Something to Believe In',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《Something to Believe In》，帶舞曲律動的靈魂樂。',
   },
   {
@@ -5610,7 +5610,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'NxWorries feat. Thundercat',
     year: 2016,
     album: 'Why Lawd?',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'NxWorries 的作品，Thundercat 參與，鬆散的靈魂節奏。',
   },
   {
@@ -5623,7 +5623,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Lucky Daye feat. Yebba',
     year: 2022,
     album: 'Table For Two',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Table For Two》，兩人對唱的深情 R&B 慢歌。',
   },
   {
@@ -5636,7 +5636,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Masego',
     year: 2018,
     album: 'Lady Lady',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在專輯《Lady Lady》，爵士感十足的 R&B。',
   },
   {
@@ -5649,7 +5649,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Masego',
     year: 2018,
     album: null,
-    moods: ['夏日', '夜晚'],
+    moods: ['夏日', '夜晚', 'Gini私藏'],
     note: 'Masego 的單曲，薩克斯風與嘻哈節奏交織的慵懶氛圍。',
   },
   {
@@ -5662,7 +5662,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'KAYTRAMINE feat. Pharrell Williams',
     year: 2020,
     album: 'KAYTRAMINÉ',
-    moods: ['夏日', '派對'],
+    moods: ['夏日', '派對', 'Gini私藏'],
     note: '收錄在專輯《KAYTRAMINÉ》，Pharrell 參與的輕快舞曲嘻哈。',
   },
   {
@@ -5675,7 +5675,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'J Dilla',
     year: 2006,
     album: 'The Shining',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《The Shining》，Dilla 招牌的搖擺鼓點。',
   },
   {
@@ -5688,7 +5688,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Betty Wright & The Roots',
     year: 2011,
     album: 'Betty Wright: The Movie',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: '收錄在專輯《Betty Wright: The Movie》，與 The Roots 合作的復古靈魂樂。',
   },
   {
@@ -5701,7 +5701,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Marvin Gaye',
     year: 1976,
     album: 'I Want You',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: '收錄在同名專輯《I Want You》，性感悠長的靈魂經典。',
   },
   {
@@ -5714,7 +5714,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Dynasty',
     year: 1980,
     album: 'Adventures in the Land of Music',
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: '收錄在同名專輯，Solar 廠牌的迪斯可放克舞曲。',
   },
   {
@@ -5727,7 +5727,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'KAGAMI & HIKARI',
     year: 2025,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -5740,7 +5740,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mai Yamane',
     year: 1981,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，1981 年發行的單曲。',
   },
   {
@@ -5753,7 +5753,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tokimeki Records feat. Mai Zaitsu',
     year: 2025,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -5766,7 +5766,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Yuji Ohno',
     year: 1977,
     album: 'Proof of the Man [人間の証明]',
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Proof of the Man [人間の証明]》。',
   },
   {
@@ -5779,7 +5779,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'tofubeats feat. Kotetsu Shoichiro',
     year: 2022,
     album: 'REFLECTION',
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《REFLECTION》。',
   },
   {
@@ -5792,7 +5792,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'tofubeats',
     year: 2019,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2019 年發行的單曲。',
   },
   {
@@ -5805,7 +5805,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'tofubeats',
     year: 2024,
     album: 'NOBODY',
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《NOBODY》。',
   },
   {
@@ -5818,7 +5818,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tokimeki Records feat. Hikari',
     year: 2021,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2021 年發行的單曲。',
   },
   {
@@ -5831,7 +5831,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'JU!iE & Tokimeki Records',
     year: 2024,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -5844,7 +5844,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'ALBATROSS',
     year: 2023,
     album: null,
-    moods: ['都會', '夜晚'],
+    moods: ['都會', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -5857,7 +5857,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DOUBLE',
     year: 1999,
     album: 'Crystal',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Crystal》。',
   },
   {
@@ -5870,7 +5870,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'ryutokasahara',
     year: 2024,
     album: 'Walking Man (Remix)',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Walking Man (Remix)》。',
   },
   {
@@ -5883,7 +5883,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Salasa',
     year: 2022,
     album: 'An Island On My Nail',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《An Island On My Nail》。',
   },
   {
@@ -5896,7 +5896,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'SIRUP feat. Daichi Yamamoto',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -5909,7 +5909,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'R.A. (re:plus Ai Ninomiya)',
     year: 2016,
     album: 'Finding Stride',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Finding Stride》。',
   },
   {
@@ -5922,7 +5922,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tsubaki feat. Nishina',
     year: 2025,
     album: 'Camellia',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Camellia》。',
   },
   {
@@ -5935,7 +5935,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tsubaki & Kohjiya',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -5948,7 +5948,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'iri',
     year: 2024,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -5961,7 +5961,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'BASI feat. Tubaki',
     year: 2019,
     album: '切愛',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《切愛》。',
   },
   {
@@ -5974,7 +5974,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MFS',
     year: 2024,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -5987,7 +5987,7 @@ window.GROOVE_TRACKS = [
     artistEn: '3House feat. Shurkn Pap',
     year: 2026,
     album: 'GAME',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《GAME》。',
   },
   {
@@ -6000,7 +6000,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LEX feat. MIYACHI',
     year: 2020,
     album: 'LiFE',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《LiFE》。',
   },
   {
@@ -6013,7 +6013,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'ISSUGI, JJJ & 5lack',
     year: 2020,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2020 年發行的單曲。',
   },
   {
@@ -6026,7 +6026,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Daichi Yamamoto',
     year: 2025,
     album: 'Secure +',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Secure +》。',
   },
   {
@@ -6039,7 +6039,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'EVISBEATS feat. Tagaryu',
     year: 2018,
     album: 'ムスヒ',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《ムスヒ》。',
   },
   {
@@ -6052,7 +6052,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'EVISBEATS feat. Tagaryu',
     year: 2012,
     album: 'ひとつになるとき',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《ひとつになるとき》。',
   },
   {
@@ -6065,7 +6065,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kenichiro Nishihara feat. Tamala',
     year: 2018,
     album: 'Kaleidoscope Suite (Best Mix and Remixes)',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Kaleidoscope Suite (Best Mix and Remixes)》。',
   },
   {
@@ -6078,7 +6078,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kenichiro Nishihara feat. Pismo',
     year: 2008,
     album: 'Kaleidoscope Suite (Best Mix and Remixes)',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Kaleidoscope Suite (Best Mix and Remixes)》。',
   },
   {
@@ -6091,7 +6091,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kenichiro Nishihara, Tamala & Takurah',
     year: 2012,
     album: 'Illuminus',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Illuminus》。',
   },
   {
@@ -6104,7 +6104,7 @@ window.GROOVE_TRACKS = [
     artistEn: 're:plus',
     year: 2011,
     album: 'Ordinary Landscape',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Ordinary Landscape》。',
   },
   {
@@ -6117,7 +6117,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Skaai & KM feat. Satoko Shibata',
     year: 2025,
     album: 'Podium',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Podium》。',
   },
   {
@@ -6130,7 +6130,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MFS, Campanella & JUMADIBA',
     year: 2025,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6143,7 +6143,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'grooveman Spot feat. MoMo',
     year: 2023,
     album: 'Lie-Sense',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Lie-Sense》。',
   },
   {
@@ -6156,7 +6156,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'grooveman Spot, Kzyboost & KENT feat. Kalpis Da Fonk',
     year: 2024,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6169,7 +6169,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'grooveman Spot feat. MED a.k.a. Medaphoar',
     year: 2006,
     album: 'ETERNAL DEVELOPMENT',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《ETERNAL DEVELOPMENT》。',
   },
   {
@@ -6182,7 +6182,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'grooveman Spot',
     year: 2012,
     album: 'Paradox',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Paradox》。',
   },
   {
@@ -6195,7 +6195,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'BAKU feat. Bron-K',
     year: 2009,
     album: 'THE 12JAPS',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《THE 12JAPS》。',
   },
   {
@@ -6208,7 +6208,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'EVISBEATS, Nagipan',
     year: 2025,
     album: '萃点',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《萃点》。',
   },
   {
@@ -6221,7 +6221,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'PUNPEE, BIM & Elle Teresa',
     year: 2025,
     album: 'Iced Out',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Iced Out》。',
   },
   {
@@ -6234,7 +6234,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'STUTS & ZOT on the WAVE feat. Tiji Jojo, Daichi Yamamoto & RYO-Z',
     year: 2025,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6247,7 +6247,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'YENTOWN feat. MonyHorse, JNKMN, PETZ, Awich & kZm',
     year: 2025,
     album: 'Y.E.N.',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Y.E.N.》。',
   },
   {
@@ -6260,7 +6260,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kaneee & STUTS',
     year: 2023,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -6273,7 +6273,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Evisbeats feat. Vivi',
     year: 2008,
     album: 'AMIDA',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《AMIDA》。',
   },
   {
@@ -6286,7 +6286,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'KREVA',
     year: 2019,
     album: '成長の記録 ~全曲バンドで録り直し~',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《成長の記録 ~全曲バンドで録り直し~》。',
   },
   {
@@ -6299,7 +6299,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Soft Lipa',
     year: 2010,
     album: '月光',
-    moods: ['都會'],
+    moods: ['都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《月光》。',
   },
   {
@@ -6312,7 +6312,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Chen Hsien-ching',
     year: 2025,
     album: '如果每天都可以 happy happy 誰想要sad:)) - 一起去度假',
-    moods: ['都會'],
+    moods: ['都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《如果每天都可以 happy happy 誰想要sad:)) - 一起去度假》。',
   },
   {
@@ -6325,7 +6325,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Cait Lin',
     year: 2025,
     album: 'GRADIENTS',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《GRADIENTS》。',
   },
   {
@@ -6338,7 +6338,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Song Bingqin feat. FLO',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -6351,7 +6351,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jocelyn 9.4.0',
     year: 2025,
     album: null,
-    moods: ['戀愛'],
+    moods: ['戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6364,7 +6364,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kiri T',
     year: 2019,
     album: 'Sugar Tapes',
-    moods: ['戀愛'],
+    moods: ['戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Sugar Tapes》。',
   },
   {
@@ -6377,7 +6377,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Armenta',
     year: 2010,
     album: null,
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2010 年發行的單曲。',
   },
   {
@@ -6390,7 +6390,7 @@ window.GROOVE_TRACKS = [
     artistEn: '45trio',
     year: 2024,
     album: 'SOUL REViEW',
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《SOUL REViEW》。',
   },
   {
@@ -6403,7 +6403,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Ismatricule',
     year: 2024,
     album: null,
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6416,7 +6416,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kazzey & Marina Santos',
     year: 2025,
     album: 'Mirage',
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Mirage》。',
   },
   {
@@ -6429,7 +6429,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'HolyBrune',
     year: 2025,
     album: null,
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6442,7 +6442,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Ryan James Carr',
     year: 2025,
     album: null,
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6455,7 +6455,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Psychic Mirrors',
     year: 2013,
     album: null,
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2013 年發行的單曲。',
   },
   {
@@ -6468,7 +6468,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Con Funk Shun',
     year: 1980,
     album: 'Spirit of Love',
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Spirit of Love》。',
   },
   {
@@ -6481,7 +6481,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Dabeull, HolyBrune & Dezzy Hollow',
     year: 2024,
     album: 'Analog Love',
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Analog Love》。',
   },
   {
@@ -6494,7 +6494,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Dabeull & HolyBrune',
     year: 2019,
     album: 'Intimate Fonk',
-    moods: ['派對', '兜風'],
+    moods: ['派對', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Intimate Fonk》。',
   },
   {
@@ -6507,7 +6507,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Randy Crawford',
     year: 1997,
     album: 'Every Kind of Mood - Randy, Randi, Randee',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Every Kind of Mood - Randy, Randi, Randee》。',
   },
   {
@@ -6520,7 +6520,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Oliver Wolf',
     year: 2024,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6533,7 +6533,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mamas Gun',
     year: 2019,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2019 年發行的單曲。',
   },
   {
@@ -6546,7 +6546,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Charities',
     year: 2023,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -6559,7 +6559,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Oliver Wolf',
     year: 2023,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -6572,7 +6572,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mayer Hawthorne',
     year: 2023,
     album: 'For All Time',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《For All Time》。',
   },
   {
@@ -6585,7 +6585,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Patchwork Inc. feat. Wyatt Waddell',
     year: 2025,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6598,7 +6598,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Phony Ppl',
     year: 2015,
     album: 'Yesterday\'s Tomorrow',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Yesterday\'s Tomorrow》。',
   },
   {
@@ -6611,7 +6611,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Velvet Funk',
     year: 2024,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6624,7 +6624,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Velvet Funk',
     year: 2025,
     album: 'Nights That Never End',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Nights That Never End》。',
   },
   {
@@ -6637,7 +6637,7 @@ window.GROOVE_TRACKS = [
     artistEn: '54 Ultra',
     year: 2025,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6650,7 +6650,7 @@ window.GROOVE_TRACKS = [
     artistEn: '54 Ultra',
     year: 2025,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6663,7 +6663,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Durand Jones & The Indications & Aaron Frazer',
     year: 2025,
     album: 'Flowers',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Flowers》。',
   },
   {
@@ -6676,7 +6676,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Gabriel Garzon-Montano',
     year: 2018,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2018 年發行的單曲。',
   },
   {
@@ -6689,7 +6689,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Crystal Winds',
     year: 1982,
     album: 'First Flight',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《First Flight》。',
   },
   {
@@ -6702,7 +6702,7 @@ window.GROOVE_TRACKS = [
     artistEn: '54 Ultra',
     year: 2024,
     album: null,
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6715,7 +6715,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Valerie Simpson',
     year: 1972,
     album: 'Valerie Simpson',
-    moods: ['戀愛', '夜晚'],
+    moods: ['戀愛', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Valerie Simpson》。',
   },
   {
@@ -6728,7 +6728,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'JANE HANDCOCK & Anderson .Paak',
     year: 2025,
     album: 'It\'s Me, Not You',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《It\'s Me, Not You》。',
   },
   {
@@ -6741,7 +6741,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jay Sean',
     year: 2008,
     album: 'My Own Way (Deluxe)',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《My Own Way (Deluxe)》。',
   },
   {
@@ -6754,7 +6754,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Viuta',
     year: 2026,
     album: 'Refer To Judgement',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Refer To Judgement》。',
   },
   {
@@ -6767,7 +6767,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MALACHI, Hokage Simon & Shante',
     year: 2024,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6780,7 +6780,7 @@ window.GROOVE_TRACKS = [
     artistEn: '01SAIL feat. Amina',
     year: 2024,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -6793,7 +6793,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Lil Summer',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -6806,7 +6806,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Glen Check',
     year: 2023,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -6819,7 +6819,7 @@ window.GROOVE_TRACKS = [
     artistEn: '3Quency',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -6832,7 +6832,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Elisha La\'Verne',
     year: 1999,
     album: 'Remix EP2',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Remix EP2》。',
   },
   {
@@ -6845,7 +6845,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'SWV',
     year: 1993,
     album: 'The Downtown EP',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《The Downtown EP》。',
   },
   {
@@ -6858,7 +6858,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Remi Soul',
     year: 2024,
     album: 'ALL4DALUV',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《ALL4DALUV》。',
   },
   {
@@ -6871,7 +6871,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'FOURTE',
     year: 2025,
     album: 'Thefourthwall',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Thefourthwall》。',
   },
   {
@@ -6884,7 +6884,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'FOURTE & Remi Soul',
     year: 2023,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -6897,7 +6897,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Gabriel Jacoby',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -6910,7 +6910,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tula Wolf & The Niiji\'s',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -6923,7 +6923,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Michi feat. Mndsgn',
     year: 2026,
     album: 'Dirty Talk: Sunshine Hotline Mixes',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Dirty Talk: Sunshine Hotline Mixes》。',
   },
   {
@@ -6936,7 +6936,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Odetto, Leita & Soyuz',
     year: 2025,
     album: 'SUNSET RADIO',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《SUNSET RADIO》。',
   },
   {
@@ -6949,7 +6949,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Sekou',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -6962,7 +6962,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Lucky Daye',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -6975,7 +6975,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Byna',
     year: 2023,
     album: 'The Archive',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《The Archive》。',
   },
   {
@@ -6988,7 +6988,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'sondaeblu feat. Blu Sun',
     year: 2026,
     album: 'Tëntëy',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Tëntëy》。',
   },
   {
@@ -7001,7 +7001,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Isaiah Falls & Mahalia',
     year: 2026,
     album: 'Lvrs Paradise (Side B)',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Lvrs Paradise (Side B)》。',
   },
   {
@@ -7014,7 +7014,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jenevieve & Lous and The Yakuza',
     year: 2026,
     album: 'CRYSALIS (CODA)',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《CRYSALIS (CODA)》。',
   },
   {
@@ -7027,7 +7027,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Honey Bxby',
     year: 2025,
     album: 'Raw Honey',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Raw Honey》。',
   },
   {
@@ -7040,7 +7040,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'D-Zine',
     year: 2006,
     album: 'UK Flava',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《UK Flava》。',
   },
   {
@@ -7053,7 +7053,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Gabriel Strick feat. Herald Sihombing',
     year: 2022,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -7066,7 +7066,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DPR IAN',
     year: 2022,
     album: 'Moodswings In To Order',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Moodswings In To Order》。',
   },
   {
@@ -7079,7 +7079,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'yedira & asheu',
     year: 2023,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -7092,7 +7092,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'RAKUNELAMA',
     year: 2024,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -7105,7 +7105,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'kyleaux',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7118,7 +7118,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bryson Tiller',
     year: 2022,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -7131,7 +7131,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'HWASA',
     year: 2022,
     album: '[Hwa Sa Show, Vol. 1] just talking to myself',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《[Hwa Sa Show, Vol. 1] just talking to myself》。',
   },
   {
@@ -7144,7 +7144,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Masego',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7157,7 +7157,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Rym',
     year: 2026,
     album: '4u',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《4u》。',
   },
   {
@@ -7170,7 +7170,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Joy Enriquez',
     year: 2001,
     album: 'Joy Enriquez',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Joy Enriquez》。',
   },
   {
@@ -7183,7 +7183,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'RealestK',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7196,7 +7196,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Miss Tyka',
     year: 2026,
     album: 'Authority',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Authority》。',
   },
   {
@@ -7209,7 +7209,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Brent Faiyaz',
     year: 2026,
     album: 'Icon',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Icon》。',
   },
   {
@@ -7222,7 +7222,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Monday Off With Bluesy feat. quinn_',
     year: 2022,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -7235,7 +7235,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jenevieve & Jordan Ward',
     year: 2026,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -7248,7 +7248,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Rae Khalil',
     year: 2024,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -7261,7 +7261,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Sage.',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7274,7 +7274,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'SAILORR',
     year: 2025,
     album: 'FROM FLORIDA\'S FINEST',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《FROM FLORIDA\'S FINEST》。',
   },
   {
@@ -7287,7 +7287,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Qendresa',
     year: 2024,
     album: 'Londra',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Londra》。',
   },
   {
@@ -7300,7 +7300,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LEA THE LEOX',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7313,7 +7313,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Neema Nekesa',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7326,7 +7326,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Slom feat. pH-1',
     year: 2022,
     album: 'WEATHER REPORT',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《WEATHER REPORT》。',
   },
   {
@@ -7339,7 +7339,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Gabriel Jacoby',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7352,7 +7352,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Leon Thomas',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7365,7 +7365,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jenevieve',
     year: 2025,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7378,7 +7378,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'GroovyRoom feat. HUH YUNJIN & Crush',
     year: 2024,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -7391,7 +7391,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Emotional Oranges',
     year: 2025,
     album: 'Orenjii',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Orenjii》。',
   },
   {
@@ -7404,7 +7404,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DEAN',
     year: 2023,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2023 年發行的單曲。',
   },
   {
@@ -7417,7 +7417,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Ivory Scott, 2 Chainz & Yung Bleu',
     year: 2025,
     album: 'MUD',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《MUD》。',
   },
   {
@@ -7430,7 +7430,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Honey Bxby',
     year: 2023,
     album: '3 Words, 8 Letters (Deluxe)',
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《3 Words, 8 Letters (Deluxe)》。',
   },
   {
@@ -7443,7 +7443,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Queen Naija & Big Sean',
     year: 2022,
     album: null,
-    moods: ['夜晚', '戀愛'],
+    moods: ['夜晚', '戀愛', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -7456,7 +7456,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Vince Staples & Mustard',
     year: 2022,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -7469,7 +7469,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Drewbyrd, DaBoii & 22nd Jim',
     year: 2025,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7482,7 +7482,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Odetto',
     year: 2026,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -7495,7 +7495,7 @@ window.GROOVE_TRACKS = [
     artistEn: '9th Wonder feat. Smitty',
     year: 2019,
     album: 'Zion IV',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Zion IV》。',
   },
   {
@@ -7508,7 +7508,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Cmnd',
     year: 2026,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -7521,7 +7521,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'pH-1 feat. Min Jiwoon',
     year: 2025,
     album: 'WHAT HAVE WE DONE',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《WHAT HAVE WE DONE》。',
   },
   {
@@ -7534,7 +7534,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DIFFRNT',
     year: 2022,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -7547,7 +7547,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Flo Rida feat. Sage the Gemini & Lookas',
     year: 2014,
     album: 'My House',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《My House》。',
   },
   {
@@ -7560,7 +7560,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'T.I.',
     year: 2003,
     album: 'Trap Muzik (Deluxe Version)',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Trap Muzik (Deluxe Version)》。',
   },
   {
@@ -7573,7 +7573,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'P-Lo & Kool John',
     year: 2024,
     album: 'Moovie! 2: The Yeequel',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Moovie! 2: The Yeequel》。',
   },
   {
@@ -7586,7 +7586,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'P-Lo & Kool John feat. Jay Anthony',
     year: 2024,
     album: 'Moovie! 2: The Yeequel',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Moovie! 2: The Yeequel》。',
   },
   {
@@ -7599,7 +7599,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'home alone.',
     year: 2025,
     album: 'Severance',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Severance》。',
   },
   {
@@ -7612,7 +7612,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Larry June & The Alchemist',
     year: 2023,
     album: 'The Great Escape',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《The Great Escape》。',
   },
   {
@@ -7625,7 +7625,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mustard & Travis Scott',
     year: 2024,
     album: 'Faith Of A Mustard Seed',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Faith Of A Mustard Seed》。',
   },
   {
@@ -7638,7 +7638,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Lil Moshpit & ZENE THE ZILLA feat. JUSTHIS',
     year: 2026,
     album: 'Show Me The Money 12 Episode 2',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Show Me The Money 12 Episode 2》。',
   },
   {
@@ -7651,7 +7651,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'David Banner',
     year: 2005,
     album: 'Certified (Bonus Track Version)',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Certified (Bonus Track Version)》。',
   },
   {
@@ -7664,7 +7664,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'David Banner & Jazze Pha',
     year: 2005,
     album: 'Certified (Bonus Track Version)',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Certified (Bonus Track Version)》。',
   },
   {
@@ -7677,7 +7677,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Rapsody feat. PJ Morton & D Smoke',
     year: 2020,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2020 年發行的單曲。',
   },
   {
@@ -7690,7 +7690,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Logic & Oddisee',
     year: 2025,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7703,7 +7703,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Layfullstop',
     year: 2019,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2019 年發行的單曲。',
   },
   {
@@ -7716,7 +7716,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'home alone.',
     year: 2025,
     album: 'i s t h i s i t ?',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《i s t h i s i t ?》。',
   },
   {
@@ -7729,7 +7729,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Larry June, 2 Chainz & The Alchemist',
     year: 2025,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7742,7 +7742,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Larry June & Cardo feat. Don Toliver',
     year: 2025,
     album: 'Until Night Comes',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Until Night Comes》。',
   },
   {
@@ -7755,7 +7755,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Dynamicduo & DJ Premier',
     year: 2014,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2014 年發行的單曲。',
   },
   {
@@ -7768,7 +7768,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Aji & JtheKidd',
     year: 2025,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -7781,7 +7781,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Common feat. Mary J. Blige',
     year: 2002,
     album: 'Electric Circus',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Electric Circus》。',
   },
   {
@@ -7794,7 +7794,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Larry June',
     year: 2024,
     album: null,
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -7807,7 +7807,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mac Miller',
     year: 2025,
     album: 'Balloonerism',
-    moods: ['都會', '兜風'],
+    moods: ['都會', '兜風', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Balloonerism》。',
   },
   {
@@ -7820,7 +7820,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Moses Yoofee Trio',
     year: 2025,
     album: 'MYT',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《MYT》。',
   },
   {
@@ -7833,7 +7833,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Societeit de Harmonie & Natasya Elvira',
     year: 2025,
     album: 'BILANGAN',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《BILANGAN》。',
   },
   {
@@ -7846,7 +7846,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Tsuyoshi Yamamoto Trio',
     year: 2025,
     album: 'REQUESTS (Live)',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《REQUESTS (Live)》。',
   },
   {
@@ -7859,7 +7859,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Terrace Martin, Robert Glasper, 9th Wonder & Kamasi Washington feat. Phoelix',
     year: 2020,
     album: 'Dinner Party',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Dinner Party》。',
   },
   {
@@ -7872,7 +7872,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Pu Poo Platter',
     year: 2023,
     album: 'A Chilling Winter Night 夜​食​堂​駭​人​事​件',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《A Chilling Winter Night 夜​食​堂​駭​人​事​件》。',
   },
   {
@@ -7885,7 +7885,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kendall Timmons & Steven Julien',
     year: 2025,
     album: 'Apron East Vol. 2',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Apron East Vol. 2》。',
   },
   {
@@ -7898,7 +7898,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Terrace Martin Presents The Pollyseeds & TERRACE MARTIN feat. Chachi',
     year: 2017,
     album: 'Sounds of Crenshaw, Vol. 1',
-    moods: ['夜晚'],
+    moods: ['夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Sounds of Crenshaw, Vol. 1》。',
   },
   {
@@ -7911,7 +7911,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MF DOOM',
     year: 2003,
     album: 'Metal Fingers Presents: Special Herbs Vol. 5 & 6',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Metal Fingers Presents: Special Herbs Vol. 5 & 6》。',
   },
   {
@@ -7924,7 +7924,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kupla & Complex Channel Records',
     year: 2026,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -7937,7 +7937,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Manny & Complex Channel Records',
     year: 2017,
     album: 'Complex Channel Collective Tapes Vol. 2',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Complex Channel Collective Tapes Vol. 2》。',
   },
   {
@@ -7950,7 +7950,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Saib & Complex Channel Records',
     year: 2026,
     album: 'Complex Channel Collective Tapes Volume 9',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Complex Channel Collective Tapes Volume 9》。',
   },
   {
@@ -7963,7 +7963,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'IbexDream',
     year: 2026,
     album: 'Chill Vibes When You Can\'t Sleep | Late Night MIX 2026',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Chill Vibes When You Can\'t Sleep | Late Night MIX 2026》。',
   },
   {
@@ -7976,7 +7976,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Hiqie',
     year: 2026,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -7989,7 +7989,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'popment',
     year: 2026,
     album: 'Cold Start Morning',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Cold Start Morning》。',
   },
   {
@@ -8002,7 +8002,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bequem',
     year: 2024,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -8015,7 +8015,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Q the trumpet',
     year: 2022,
     album: 'Mood Washing',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Mood Washing》。',
   },
   {
@@ -8028,7 +8028,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kairo Keyz & Thiago Sub',
     year: 2025,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8041,7 +8041,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'afterandafter',
     year: 2026,
     album: 'Almost Love',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Almost Love》。',
   },
   {
@@ -8054,7 +8054,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'afterandafter',
     year: 2026,
     album: 'This Is Ours',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《This Is Ours》。',
   },
   {
@@ -8067,7 +8067,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LOST IN THE SAUCE',
     year: 2024,
     album: 'Unreal Album',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Unreal Album》。',
   },
   {
@@ -8080,7 +8080,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LOST IN THE SAUCE',
     year: 2025,
     album: 'Pleasure Inducing Elements',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Pleasure Inducing Elements》。',
   },
   {
@@ -8093,7 +8093,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LOST IN THE SAUCE',
     year: 2025,
     album: 'Pleasure Inducing Elements',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Pleasure Inducing Elements》。',
   },
   {
@@ -8106,7 +8106,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'NF Zessho',
     year: 2022,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -8119,7 +8119,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'afterandafter',
     year: 2026,
     album: 'Feelings I Couldn’t Hold',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Feelings I Couldn’t Hold》。',
   },
   {
@@ -8132,7 +8132,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Sweet William',
     year: 2019,
     album: 'Brown',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Brown》。',
   },
   {
@@ -8145,7 +8145,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DJ.Fresh',
     year: 2026,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8158,7 +8158,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DJ.Fresh',
     year: 2025,
     album: 'The Sound Of DJ.Fresh Sessions Vol Two',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《The Sound Of DJ.Fresh Sessions Vol Two》。',
   },
   {
@@ -8171,7 +8171,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DJ.Fresh',
     year: 2025,
     album: 'The Sound Of DJ.Fresh Sessions Vol Two',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《The Sound Of DJ.Fresh Sessions Vol Two》。',
   },
   {
@@ -8184,7 +8184,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bread Bag Beats',
     year: 2024,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -8197,7 +8197,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bread Bag Beats',
     year: 2026,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8210,7 +8210,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DJ.Fresh',
     year: 2026,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8223,7 +8223,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'YG Hypnos',
     year: 2018,
     album: 'Analog Noise',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Analog Noise》。',
   },
   {
@@ -8236,7 +8236,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'LJones',
     year: 2012,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2012 年發行的單曲。',
   },
   {
@@ -8249,7 +8249,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Raashan Ahmad feat. Sean Lamarr & Helen Kaise',
     year: 2013,
     album: 'Ceremony',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Ceremony》。',
   },
   {
@@ -8262,7 +8262,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'DROPLIKEAI',
     year: 2025,
     album: 'Jazzy Touch',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Jazzy Touch》。',
   },
   {
@@ -8275,7 +8275,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bread Bag Beats',
     year: 2025,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8288,7 +8288,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Pastel feat. Bagira',
     year: 2022,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2022 年發行的單曲。',
   },
   {
@@ -8301,7 +8301,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Shuko & Ruck P',
     year: 2024,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -8314,7 +8314,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Ray Saetta',
     year: 2025,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8327,7 +8327,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'MiddieBeats',
     year: 2020,
     album: 'Middie Tapes Vol. I',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Middie Tapes Vol. I》。',
   },
   {
@@ -8340,7 +8340,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Freddie Joachim',
     year: 2020,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2020 年發行的單曲。',
   },
   {
@@ -8353,7 +8353,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Hiqie',
     year: 2024,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -8366,7 +8366,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Evil Needle',
     year: 2012,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2012 年發行的單曲。',
   },
   {
@@ -8379,7 +8379,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Knxwledge feat. Durand Bernarr & Rose Gold',
     year: 2020,
     album: '1988',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《1988》。',
   },
   {
@@ -8392,7 +8392,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'BIG-8',
     year: 2021,
     album: 'Lost Home',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Lost Home》。',
   },
   {
@@ -8405,7 +8405,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bread Bag Beats',
     year: 2024,
     album: 'Coffee Shop, Vol. 2',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Coffee Shop, Vol. 2》。',
   },
   {
@@ -8418,7 +8418,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Bread Bag Beats',
     year: 2024,
     album: 'Coffee Shop, Vol. 2',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Coffee Shop, Vol. 2》。',
   },
   {
@@ -8431,7 +8431,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Vanilla',
     year: 2025,
     album: 'Time Goes By Pt. I',
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Time Goes By Pt. I》。',
   },
   {
@@ -8444,7 +8444,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Abel Beats',
     year: 2025,
     album: null,
-    moods: ['夜晚', '都會'],
+    moods: ['夜晚', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8457,7 +8457,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Nu Aspect',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8470,7 +8470,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Stoto',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8483,7 +8483,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Umaedo',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8496,7 +8496,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Luna Sera',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8509,7 +8509,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Sole Mare',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8522,7 +8522,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Morena',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8535,7 +8535,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Terrence Parker',
     year: 2008,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2008 年發行的單曲。',
   },
   {
@@ -8548,7 +8548,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Deibys Marquez',
     year: 2026,
     album: 'Dusty Frequencies',
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Dusty Frequencies》。',
   },
   {
@@ -8561,7 +8561,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Noxygen',
     year: 2026,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8574,7 +8574,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'The Bausa',
     year: 2025,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8587,7 +8587,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jasmine Kelly, Lushroom & sanjay.',
     year: 2024,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2024 年發行的單曲。',
   },
   {
@@ -8600,7 +8600,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'HK',
     year: 2025,
     album: null,
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8613,7 +8613,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Steven Julien & Kyle Hall',
     year: 2023,
     album: 'Crown',
-    moods: ['派對', '夜晚'],
+    moods: ['派對', '夜晚', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Crown》。',
   },
   {
@@ -8626,7 +8626,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kcik',
     year: 2026,
     album: null,
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8639,7 +8639,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Rez-De-Chaussee',
     year: 2026,
     album: 'Saint-Tropez',
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Saint-Tropez》。',
   },
   {
@@ -8652,7 +8652,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Thomas Asselman, morisan & Sound Momentum',
     year: 2026,
     album: null,
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8665,7 +8665,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Mylko',
     year: 2026,
     album: null,
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8678,7 +8678,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Brunoir',
     year: 2026,
     album: null,
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8691,7 +8691,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Breakbot',
     year: 2010,
     album: 'Baby I\'m Yours',
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Baby I\'m Yours》。',
   },
   {
@@ -8704,7 +8704,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Kelvin Momo feat. MaWhoo, Kagiso & Maremo Violin',
     year: 2024,
     album: 'Ntsako',
-    moods: ['派對', '夏日'],
+    moods: ['派對', '夏日', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Ntsako》。',
   },
   {
@@ -8717,7 +8717,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Jay Stacks Beats',
     year: 2025,
     album: null,
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2025 年發行的單曲。',
   },
   {
@@ -8730,7 +8730,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'FETISH',
     year: 2022,
     album: 'Come Check This (The Remixes)',
-    moods: ['派對', '都會'],
+    moods: ['派對', '都會', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，收錄在《Come Check This (The Remixes)》。',
   },
   {
@@ -8743,7 +8743,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Sooyoon',
     year: 2026,
     album: null,
-    moods: ['派對'],
+    moods: ['派對', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
   {
@@ -8756,7 +8756,7 @@ window.GROOVE_TRACKS = [
     artistEn: 'Imael Angel & Cali Bee',
     year: 2026,
     album: null,
-    moods: ['派對'],
+    moods: ['派對', 'Gini私藏'],
     note: 'Gini 私房歌單選曲，2026 年發行的單曲。',
   },
 ];

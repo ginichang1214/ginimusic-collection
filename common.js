@@ -7,7 +7,8 @@
   const LINES = window.GROOVE_LINES || [];
   const TRACKS = window.GROOVE_TRACKS || [];
   const ALL = '全部';
-  const MOODS = ['夜晚', '夏日', '都會', '戀愛', '兜風', '派對'];
+  const GINI = 'Gini私藏'; // Gini 自己 YouTube Music 歌單「Gini's list」裡的歌
+  const MOODS = [GINI, '夜晚', '夏日', '都會', '戀愛', '兜風', '派對'];
   // 年份範圍：爵士站有 1930 年代的錄音，所以下限放到 1920
   const YEAR_MIN = 1920;
   const YEAR_MAX = 2026;
@@ -341,7 +342,7 @@
       mood: {
         label: '氛圍',
         options: () => MOODS.filter((m) => tracks.some((t) => t.moods.includes(m)))
-          .map((m) => ({ value: m, label: `#${m}` })),
+          .map((m) => ({ value: m, label: `#${m}`, count: m === GINI ? countBy((t) => t.moods.includes(m)) : null })),
         test: (t, v) => t.moods.includes(v),
       },
       decade: {
@@ -423,7 +424,7 @@
           ),
           h('p', { class: 'meta' }, `${t.year} · `, t.album ? h('span', { lang: langOf(t.album, t.line) }, `《${t.album}》`) : '單曲'),
           h('p', { class: 'note' }, t.note),
-          h('ul', { class: 'tags', 'aria-label': '氛圍' }, t.moods.map((m) => h('li', {}, `#${m}`))),
+          h('ul', { class: 'tags', 'aria-label': '氛圍' }, t.moods.map((m) => h('li', { class: m === GINI ? 'gini' : null }, `#${m}`))),
         ),
         h('div', { class: 'links' },
           LINKS.map((l) => h('a', {

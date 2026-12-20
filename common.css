@@ -492,3 +492,33 @@ footer a { color: var(--focus); }
   .is-boarding .status i { animation: none; }
   .card { transition: none; }
 }
+
+/* #Gini私藏：Gini 自己歌單裡的歌，用粉紅到金色的漸層和閃爍星星標出來 */
+.chip[data-value="Gini私藏"] {
+  border-color: #ff8fc4;
+  background: linear-gradient(120deg, rgba(255, 111, 181, 0.16), rgba(255, 211, 110, 0.16));
+  color: #ffd9ec;
+}
+.chip[data-value="Gini私藏"]::before {
+  content: "✦";
+  margin-right: 0.35em;
+  color: #ffd36e;
+  animation: gini-twinkle 1.8s ease-in-out infinite;
+}
+.chip[data-value="Gini私藏"][aria-pressed="true"] {
+  background: linear-gradient(120deg, #ff6fb5, #ffd36e);
+  color: #2a1020;
+}
+.chip[data-value="Gini私藏"][aria-pressed="true"]::before { color: #2a1020; }
+.tags li.gini {
+  background: linear-gradient(120deg, rgba(255, 111, 181, 0.22), rgba(255, 211, 110, 0.22));
+  color: #ffd9ec;
+  font-weight: 700;
+}
+@keyframes gini-twinkle {
+  0%, 100% { opacity: 1; transform: scale(1) rotate(0deg); }
+  50% { opacity: 0.45; transform: scale(0.75) rotate(45deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .chip[data-value="Gini私藏"]::before { animation: none; }
+}
