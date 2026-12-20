@@ -321,7 +321,7 @@
       stats: $('#stats'),
       shuffle: $('#shuffle'),
     };
-    const state = { query: '', line: ALL, genre: ALL, mood: ALL, decade: ALL, sort: 'year-asc' };
+    const state = { query: '', line: ALL, genre: ALL, mood: ALL, decade: ALL, sort: 'year-desc' };
     tracks.forEach((t, i) => { t.accent = accentOf(t, i); });
 
     const countBy = (fn) => tracks.filter(fn).length;
@@ -347,7 +347,7 @@
       decade: {
         label: '年代',
         allLabel: `${decadesIn(tracks)[0] || YEAR_MIN}–${YEAR_MAX}`,
-        options: () => decadesIn(tracks).map((d) => ({ value: d, label: decadeLabel(d), count: countBy((t) => decadeOf(t.year) === d) })),
+        options: () => decadesIn(tracks).reverse().map((d) => ({ value: d, label: decadeLabel(d), count: countBy((t) => decadeOf(t.year) === d) })),
         test: (t, v) => decadeOf(t.year) === v,
       },
     };
