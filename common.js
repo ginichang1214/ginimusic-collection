@@ -59,6 +59,7 @@
   const KANA = /[぀-ヿ]/;
   const HAN = /[㐀-鿿豈-﫿]/;
   function langOf(text, line) {
+    if (/[\uac00-\ud7a3]/.test(text)) return 'ko';
     if (KANA.test(text)) return 'ja';
     if (HAN.test(text)) return line === 'tokyo' ? 'ja' : 'zh-Hant';
     return 'en';
@@ -472,7 +473,21 @@
       if (!el) return;
       el.classList.add('spotlight');
       el.prepend(h('span', { class: 'badge' }, '今晚就聽這首'));
-      el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+      // 畫面外的卡片還沒畫出來，高度只是估計值：先瞬間跳到附近讓它們畫好，再滑到定位。
+      // 定位點是固定篩選列下方的正中間，歌名才不會被蓋住
+      const bar = document.querySelector('.controls');
+      const offset = () => {
+        const r = el.getBoundingClientRect();
+        const top = bar && getComputedStyle(bar).position === 'sticky' ? bar.offsetHeight : 0;
+        return r.top - top - Math.max(12, (window.innerHeight - top - r.height) / 2);
+      };
+      let step = 0;
+      const settle = () => {
+        const last = ++step > 4;
+        window.scrollBy({ top: offset() - (last || reduceMotion ? 0 : 160), behavior: last && !reduceMotion ? 'smooth' : 'instant' });
+        if (!last) requestAnimationFrame(settle);
+      };
+      settle();
       el.focus({ preventScroll: true });
     }
 

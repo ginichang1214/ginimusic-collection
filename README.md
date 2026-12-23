@@ -1,6 +1,6 @@
 # GROOVE STATION
 
-六條音樂路線的總站。每條路線是一座城市的律動，各有一個車站頁面：
+七條音樂路線的總站。每條路線是一座城市的律動，各有一個車站頁面：
 
 | 路線 | 車站 | 曲風 | 網址 |
 | --- | --- | --- | --- |
@@ -11,15 +11,16 @@
 | HIP HOP R&B TOWN | 亞特蘭大站 | Hip Hop、R&B | https://ginichang1214.github.io/ginimusic-collection/hiphop-rnb-town/ |
 | SWING STREET | 紐約站 | Jazz | https://ginichang1214.github.io/ginimusic-collection/swing-street/ |
 | HOUSE PARTY | 倫敦站 | House、Garage | https://ginichang1214.github.io/ginimusic-collection/house-party/ |
+| SEOUL AFTER HOURS | 首爾站 | K-R&B、K-Hip Hop、K-Pop | https://ginichang1214.github.io/ginimusic-collection/seoul-after-hours/ |
 
-目前收錄 668 首：東京站 88、台北站 103、紐奧良站 106、亞特蘭大站 220、紐約站 87、倫敦站 64。其中 307 首是從 Gini 自己的 YouTube Music 歌單「Gini's list」前 600 首挑出來的私房選曲。
+目前收錄 1,175 首：東京站 130、台北站 152、紐奧良站 186、亞特蘭大站 384、紐約站 153、倫敦站 80、首爾站 90。其中 786 首是 Gini 自己的 YouTube Music 歌單「Gini's list」裡的歌（目前處理到第 1,212 首），在氛圍篩選按「#Gini私藏」就能看到。
 
 ## 網站上有什麼
 
 - **車站分頁**：每一頁最上面都有分頁，可以在首頁和各車站之間切換；寬螢幕放不下時會自動排成兩行。
 - **翻牌看板**：
   - 首頁的看板一條路線一個月台，每排輪流翻出那條路線的年代和歌名，點一排就跳到那首歌。
-  - 各站的「本站時刻表」也是翻牌看板，上面還有跑馬燈到站廣播，下面有「下一站」連結。所有車站繞成一圈：東京 → 台北 → 紐奧良 → 亞特蘭大 → 紐約 → 倫敦 → 東京。
+  - 各站的「本站時刻表」也是翻牌看板，上面還有跑馬燈到站廣播，下面有「下一站」連結。所有車站繞成一圈：東京 → 台北 → 紐奧良 → 亞特蘭大 → 紐約 → 倫敦 → 首爾 → 東京。
 - **路線導覽車票**：首頁每條路線一張車票，有每站的小故事和代表曲。
 - **集章**：去過的車站會在首頁車票上蓋「已到站」章，所有車站都集滿會顯示「全線制霸」。記錄只存在訪客自己的瀏覽器裡。
 - **背景音樂**：首頁右下角的〈Last Train Groove 末班車〉是本站原創，用瀏覽器即時合成，不需要音檔。瀏覽器不允許網頁自己出聲，所以要等訪客按下才播放。
@@ -30,6 +31,7 @@
   想先看效果，網址後面加 `?riders` 就好。
 - **紐約站的小鋼琴**：主視覺底下有兩個八度的鋼琴，點琴鍵會亮起來並發出聲音；沒人彈時偶爾自己亮一下。
 - **倫敦站的雷射**：雷射光跟著 124 BPM 掃過天空，電腦上會跟著滑鼠轉向，倫敦眼也會慢慢轉。
+- **首爾站的彩虹噴泉**：點一下盤浦大橋，噴泉就噴高，還會彈一個 R&B 和弦，每點一次換下一個；南山塔的燈光會慢慢變色。
 - **篩選與搜尋**：依路線（首頁）或曲風（各站）、氛圍、年代篩選，可以搜尋歌名、歌手、專輯，也能依年份或歌手排序。
 - **今晚聽哪首？**：從目前的篩選結果隨機挑一首，看板也會跟著翻到那首。
 - **收聽連結**：每首歌都有 YouTube、Spotify、Apple Music 連結。有填直接連結就開那首歌，沒填就開平台搜尋頁。本站不提供音檔。
@@ -68,7 +70,7 @@ python -m http.server 5173
 ```js
 {
   id: 'song-id',            // 不可重複，用英文和連字號
-  line: 'taipei',           // 放在哪一站：tokyo、taipei、neworleans、atlanta、newyork、london
+  line: 'taipei',           // 放在哪一站：tokyo、taipei、neworleans、atlanta、newyork、london、seoul
   genre: '華語 R&B',         // 卡片上的曲風小標，車站頁的曲風篩選會自動出現
   title: '歌名',
   romaji: 'Ge Ming',        // 顯示在翻牌看板上，只能用英文字母和數字（中文歌填拼音或英文歌名）

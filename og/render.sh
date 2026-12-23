@@ -34,7 +34,7 @@ shoot tokyo-nights/og-image.png "$(template tokyo-nights.html "e=%E3%82%B7%E3%83
 
 # 其他車站：直接截車站頁面的主視覺
 if curl -s -o /dev/null "$SERVER/"; then
-  for dir in taipei-image funk-soul-train hiphop-rnb-town swing-street house-party; do
+  for dir in taipei-image funk-soul-train hiphop-rnb-town swing-street house-party seoul-after-hours; do
     shoot "$dir/og-image.png" "$SERVER/$dir/?og"
   done
 else

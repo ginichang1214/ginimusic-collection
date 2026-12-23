@@ -86,4 +86,18 @@ window.GROOVE_LINES = [
     story: 'House 在 1980 年代誕生於芝加哥，1988 年飄洋過海，在英國掀起「第二個愛之夏」的銳舞熱潮。從倉庫派對、UK Garage 到 Disclosure 和 Fred again..，倫敦讓四四拍的律動一直跳到今天。',
     picks: ['frankie-knuckles-your-love', 'robin-s-show-me-love', 'disclosure-latch'],
   },
+  {
+    id: 'seoul',
+    no: 7,
+    code: 'SEL',
+    color: '#5b8cff',
+    name: 'SEOUL AFTER HOURS',
+    station: '首爾站',
+    city: 'SEOUL',
+    tab: 'SEOUL AFTER HOURS：首爾站',
+    path: 'seoul-after-hours/',
+    genres: 'K-R&B · K-Hip Hop',
+    story: '1992 年，徐太志和孩子們把饒舌帶進韓國流行樂，弘大一帶的俱樂部接著養出一代嘻哈歌手。2010 年代，DEAN、Crush、Zion.T 的深夜 R&B 從首爾紅到海外，成了末班地鐵之後、漢江邊吹風時最好的配樂。',
+    picks: ['k-dean-instagram', 'k-zion-t-yanghwa-brdg', 'k-zico-any-song'],
+  },
 ];

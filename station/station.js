@@ -20,6 +20,7 @@
     atlanta: ['#a98bff', '#ff6fd8', '#5fe3e8', '#ffd23f', '#7ef0b5'],
     newyork: ['#ff5a5f', '#e9c46a', '#8ecae6', '#f4a261', '#c9b6ff'],
     london: ['#7cf06a', '#ff4fd8', '#41e1ff', '#ffe14d', '#b18cff'],
+    seoul: ['#7ba4ff', '#ff9ad5', '#ffd98a', '#7ee8c8', '#b79bff'],
   };
   const palette = PALETTES[lineId] || PALETTES.tokyo;
   const genres = [...new Set(tracks.map((t) => t.genre))];
@@ -453,6 +454,215 @@
       </svg>`;
   }
 
+  // 首爾：漢江夜景。左邊是南山上的首爾塔，右邊是樂天世界塔，
+  // 前景是盤浦大橋，彩虹噴泉由 bridgeFountain() 畫在 canvas 上
+  const SEOUL = { W: 1600, H: 560, deck: 418, river: 470 };
+  function seoulSkyline() {
+    const rand = G.seeded(82);
+    const { W, H, deck, river } = SEOUL;
+    const r1 = (n) => n.toFixed(1);
+    const block = (x, w, hgt, cls, density, step) => {
+      const y = river - hgt;
+      let s = `<rect class="${cls}" x="${r1(x)}" y="${r1(y)}" width="${r1(w)}" height="${r1(hgt)}"/>`;
+      for (let wy = y + 12; wy < deck - 8; wy += 14) {
+        for (let wx = x + 7; wx < x + w - 8; wx += step) {
+          if (rand() < density) s += `<rect class="win${rand() > 0.82 ? ' c' : ''}" x="${r1(wx)}" y="${r1(wy)}" width="5" height="6"/>`;
+        }
+      }
+      return s;
+    };
+    let far = '';
+    for (let x = 0; x < W;) {
+      const w = 40 + rand() * 70;
+      far += block(x, w, 100 + rand() * 90, 'far', 0.12, 12);
+      x += w + 4 + rand() * 12;
+    }
+    // 漢江邊一整排的公寓大樓，牆上漆著棟號
+    let apts = '';
+    let no = 101;
+    for (let x = 440; x < 1180;) {
+      const w = 62 + rand() * 26;
+      const hgt = 120 + rand() * 46;
+      apts += block(x, w, hgt, 'apt', 0.42, 11);
+      apts += `<text class="apt-no" x="${r1(x + w / 2)}" y="${r1(river - hgt - 5)}">${no++}</text>`;
+      x += w + 16 + rand() * 20;
+    }
+    // 南山和首爾塔：塔身會慢慢變色
+    const tower = `
+      <g class="namsan"><path class="hill" d="M0 470 L0 330 C 90 300, 150 250, 235 236 S 330 240, 400 300 S 540 390, 640 470 Z"/>
+      <g class="ntower">
+        <rect class="nt-body" x="252" y="112" width="16" height="130"/>
+        <path class="nt-body" d="M236 242 L284 242 L276 226 L244 226 Z"/>
+        <path class="nt-deck" d="M232 112 L288 112 L282 92 L238 92 Z"/>
+        <rect class="nt-deck" x="236" y="116" width="48" height="8" rx="2"/>
+        <rect class="nt-deck" x="240" y="80" width="40" height="9" rx="2"/>
+        <rect class="nt-body" x="250" y="62" width="20" height="18"/>
+        <rect class="nt-mast" x="257" y="4" width="6" height="58"/>
+        <rect class="nt-red" x="257" y="16" width="6" height="10"/><rect class="nt-red" x="257" y="38" width="6" height="10"/>
+        <circle class="nt-beacon" cx="260" cy="4" r="4"/>
+      </g></g>`;
+    // 樂天世界塔：往上收的弧線、頂端分成兩片
+    let floors = '';
+    for (let y = 70; y < deck; y += 12) floors += `<rect x="1296" y="${y}" width="108" height="1.4"/>`;
+    const lotte = `
+      <g class="lotte">
+        <clipPath id="sel-lotte"><path d="M1296 470 C 1300 300, 1318 130, 1343 22 L1348 60 L1352 60 L1357 22 C 1382 130, 1400 300, 1404 470 Z"/></clipPath>
+        <g clip-path="url(#sel-lotte)"><rect x="1290" y="0" width="120" height="470" fill="url(#sel-glass)"/><g class="lotte-floors">${floors}</g><rect class="lotte-seam" x="1348.5" y="40" width="3" height="430"/></g>
+      </g>`;
+    // 63 大樓：金色玻璃帷幕
+    const gold = `<path d="M1196 470 L1204 214 L1252 214 L1260 470 Z" fill="url(#sel-gold)"/>`;
+    // 霓虹招牌：노래방 = KTV，음악 = 音樂
+    const sign = (x, y, chars, cls) => `
+      <g class="hangul ${cls}"><rect x="${x}" y="${y}" width="38" height="${chars.length * 32 + 14}" rx="6"/>${[...chars].map((c, i) => `<text x="${x + 19}" y="${y + 32 + i * 32}">${c}</text>`).join('')}</g>`;
+    // 盤浦大橋：上層車道、下層潛水橋、橋墩和路燈
+    let piers = '';
+    let lamps = '';
+    for (let x = 50; x < W; x += 150) piers += `<path d="M${x - 16} ${deck + 10} L${x + 16} ${deck + 10} L${x + 10} ${river + 14} L${x - 10} ${river + 14} Z"/>`;
+    for (let x = 20; x < W; x += 60) lamps += `<circle cx="${x}" cy="${deck - 16}" r="2.6"/><rect x="${x - 0.6}" y="${deck - 14}" width="1.2" height="14"/>`;
+    let ripples = '';
+    const ripple = (cx, half, color, n, cls = '') => {
+      ripples += `<g class="${cls}">`;
+      for (let i = 0; i < n; i++) {
+        const w = Math.max(8, half * 2 - i * 5);
+        ripples += `<rect class="ripple" x="${r1(cx - w / 2 + rand() * 8 - 4)}" y="${river + 16 + i * 9}" width="${r1(w)}" height="2.6" fill="${color}" style="animation-delay:-${(rand() * 3).toFixed(2)}s"/>`;
+      }
+      ripples += '</g>';
+    };
+    ripple(260, 26, '#8fd3ff', 8, 'namsan');
+    ripple(1350, 34, '#9db7ff', 8, 'jamsil');
+    ripple(1228, 24, '#ffd98a', 7);
+    ripple(700, 40, '#ff9ad5', 5);
+    ripple(980, 40, '#ffe9a8', 5);
+    return `
+      <svg class="sel-city" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="sel-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe9ff"/><stop offset="0.3" stop-color="#6f8fe0"/><stop offset="1" stop-color="#1a2350"/></linearGradient>
+          <linearGradient id="sel-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="0.5" stop-color="#a8742e"/><stop offset="1" stop-color="#3d2a1a"/></linearGradient>
+          <linearGradient id="sel-river" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141b44"/><stop offset="1" stop-color="#070914"/></linearGradient>
+        </defs>
+        ${far}${tower}${gold}<g class="jamsil">${lotte}</g>${apts}
+        <rect class="bank" x="0" y="${deck}" width="${W}" height="${river - deck}"/>
+        ${sign(596, 272, '노래방', 'pink')}${sign(1080, 290, '음악', 'blue')}
+        <rect x="0" y="${river}" width="${W}" height="${H - river}" fill="url(#sel-river)"/>
+        <g class="ripples">${ripples}</g>
+        <g class="banpo"><g class="piers">${piers}</g><rect class="deck-low" x="0" y="${river - 14}" width="${W}" height="6"/><rect class="deck" x="0" y="${deck}" width="${W}" height="12"/><g class="lamps">${lamps}</g></g>
+      </svg>`;
+  }
+
+  // 盤浦大橋的彩虹噴泉：平常輕輕噴，點一下大橋就噴得又高又遠，再彈一個 R&B 和弦
+  function bridgeFountain(art) {
+    const hero = art.parentElement;
+    const canvas = h('canvas', { class: 'fountain', 'aria-hidden': 'true' });
+    art.append(canvas);
+    const g = canvas.getContext('2d');
+    const { W, H, deck, river } = SEOUL;
+    const IDLE = 0.45;
+    let power = isOg ? 1 : IDLE;
+    let visible = true;
+    let scale = 1;
+    let ox = 0;
+    let oy = 0;
+    const resize = () => {
+      const w = canvas.clientWidth;
+      const hgt = canvas.clientHeight;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = w * dpr;
+      canvas.height = hgt * dpr;
+      scale = Math.max(w / W, hgt / H) * dpr; // 跟 SVG 的 slice 對齊
+      ox = (w * dpr - W * scale) / 2;
+      oy = hgt * dpr - H * scale;
+    };
+    const draw = (t) => {
+      g.setTransform(1, 0, 0, 1, 0, 0);
+      g.clearRect(0, 0, canvas.width, canvas.height);
+      g.setTransform(scale, 0, 0, scale, ox, oy);
+      g.globalCompositeOperation = 'lighter';
+      for (let x = 24, i = 0; x < W; x += 24, i++) {
+        const p = power * (0.82 + 0.18 * Math.sin(t * 1.7 + i * 0.45));
+        const sway = Math.sin(t * 0.9 + i * 0.22) * 46 * p;
+        const cx = x + sway * 0.4;
+        const cy = deck - 150 * p;
+        const ex = x + sway;
+        const ey = river + 14 + 34 * p;
+        const hue = (x / W) * 320 + t * 26;
+        g.strokeStyle = `hsla(${hue}, 95%, 66%, ${0.26 + 0.24 * p})`;
+        g.lineWidth = 2 + 3.4 * p;
+        g.beginPath();
+        g.moveTo(x, deck + 6);
+        g.quadraticCurveTo(cx, cy, ex, ey);
+        g.stroke();
+        g.fillStyle = `hsla(${hue}, 100%, 84%, ${0.35 + 0.45 * p})`;
+        for (let k = 0; k < 9; k++) {
+          const u = (k / 9 + t * 0.55 + i * 0.13) % 1;
+          const v = 1 - u;
+          const px = v * v * x + 2 * v * u * cx + u * u * ex + Math.sin(i * 7 + k * 3) * 3 * u;
+          const py = v * v * (deck + 6) + 2 * v * u * cy + u * u * ey;
+          g.fillRect(px, py, 2.2, 2.2);
+        }
+      }
+    };
+    let last = 0;
+    const loop = (ms) => {
+      if (visible && !document.hidden) {
+        const dt = Math.min(0.05, (ms - last) / 1000);
+        if (!isOg) power += (IDLE - power) * dt * 0.55; // 慢慢降回平常的高度
+        draw(ms / 1000);
+      }
+      last = ms;
+      requestAnimationFrame(loop);
+    };
+    new ResizeObserver(() => { resize(); draw(2); }).observe(canvas);
+    if (!G.reduceMotion) {
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(canvas);
+      requestAnimationFrame(loop);
+    }
+
+    // 每點一次換下一個和弦：Fmaj9 → Em7 → Dm9 → Cmaj9
+    const CHORDS = [[41, 57, 60, 64, 67], [40, 55, 59, 62, 67], [38, 53, 57, 60, 64], [36, 52, 55, 59, 62]];
+    let step = 0;
+    let ctx = null;
+    const chord = () => {
+      try {
+        if (!ctx) {
+          if (navigator.audioSession) navigator.audioSession.type = 'playback';
+          ctx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        ctx.resume();
+        const lp = ctx.createBiquadFilter();
+        lp.type = 'lowpass';
+        lp.frequency.value = 1800;
+        lp.connect(ctx.destination);
+        CHORDS[step++ % CHORDS.length].forEach((midi, i) => {
+          const t = ctx.currentTime + i * 0.035;
+          const out = ctx.createGain();
+          out.gain.setValueAtTime(0.0001, t);
+          out.gain.exponentialRampToValueAtTime(i ? 0.075 : 0.13, t + 0.015);
+          out.gain.exponentialRampToValueAtTime(0.0001, t + 2.6);
+          out.connect(lp);
+          [[1, 1], [2, 0.3], [4, 0.08]].forEach(([mul, vol]) => {
+            const o = ctx.createOscillator();
+            const og = ctx.createGain();
+            o.frequency.value = 440 * 2 ** ((midi - 69) / 12) * mul;
+            og.gain.value = vol;
+            o.connect(og).connect(out);
+            o.start(t);
+            o.stop(t + 2.7);
+          });
+        });
+      } catch {
+        // 不支援 Web Audio 的瀏覽器就只噴水不出聲
+      }
+    };
+    const btn = h('button', { type: 'button', class: 'fountain-btn', 'aria-label': '點一下盤浦大橋，噴出彩虹噴泉' },
+      h('span', { 'aria-hidden': 'true' }, '點大橋噴彩虹 ♪'));
+    btn.addEventListener('click', () => {
+      power = 1;
+      chord();
+      if (G.reduceMotion) draw(2);
+    });
+    hero.append(btn);
+  }
+
   const ART = {
     // 東京：黃昏的海灣、條紋夕陽和天際線
     tokyo(art) {
@@ -543,6 +753,13 @@
         hero.style.setProperty('--aim', `${aim.toFixed(1)}deg`);
       });
       hero.addEventListener('pointerleave', () => hero.style.setProperty('--aim', '0deg'));
+    },
+
+    // 首爾：漢江夜景、會變色的南山塔，盤浦大橋的彩虹噴泉點一下就噴高
+    seoul(art) {
+      art.append(h('div', { class: 'stars' }), h('div', { class: 'moon' }));
+      art.insertAdjacentHTML('beforeend', seoulSkyline());
+      bridgeFountain(art);
     },
   };
 
