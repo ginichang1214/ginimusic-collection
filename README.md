@@ -13,7 +13,7 @@
 | HOUSE PARTY | 倫敦站 | House、Garage | https://ginichang1214.github.io/ginimusic-collection/house-party/ |
 | SEOUL AFTER HOURS | 首爾站 | K-R&B、K-Hip Hop、K-Pop | https://ginichang1214.github.io/ginimusic-collection/seoul-after-hours/ |
 
-目前收錄 1,175 首：東京站 130、台北站 152、紐奧良站 186、亞特蘭大站 384、紐約站 153、倫敦站 80、首爾站 90。其中 786 首是 Gini 自己的 YouTube Music 歌單「Gini's list」裡的歌（目前處理到第 1,212 首），在氛圍篩選按「#Gini私藏」就能看到。
+目前收錄 1,296 首：東京站 146、台北站 172、紐奧良站 204、亞特蘭大站 420、紐約站 163、倫敦站 90、首爾站 101。其中 912 首是 Gini 自己的 YouTube Music 歌單「Gini's list」裡的歌（1,364 首已全部整理完），在氛圍篩選按「#Gini私藏」就能看到。
 
 ## 網站上有什麼
 
